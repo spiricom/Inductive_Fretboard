@@ -545,9 +545,9 @@
     "last_paths": {
       "idf": "",
       "netlist": "",
-      "plot": "New_Fretboard_rev6_FAB/",
+      "plot": "New_Fretboard_rev6.2_FAB/",
       "specctra_dsn": "",
-      "step": "",
+      "step": "new_fretboard_rev6.step",
       "vrml": ""
     },
     "page_layout_descr_file": ""

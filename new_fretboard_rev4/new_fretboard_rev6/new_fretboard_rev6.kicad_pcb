@@ -147,7 +147,7 @@
 			(mirror no)
 			(drillshape 0)
 			(scaleselection 1)
-			(outputdirectory "New_Fretboard_rev6_FAB/")
+			(outputdirectory "New_Fretboard_rev6.2_FAB/")
 		)
 	)
 	(footprint "PCM_4ms_Resistor:R_0603"
@@ -662,12 +662,6 @@
 		(path "/d81dbdcc-6717-4204-aeca-4e4d7aa8f7e3/f65a7fcb-997b-4e85-850b-261c890b29da")
 		(sheetname "/ch2/")
 		(sheetfile "../new_fretboard_rev4/new_fretboard_rev4.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "2" "1")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -1245,12 +1239,6 @@
 		(path "/d81dbdcc-6717-4204-aeca-4e4d7aa8f7e3/2f4b6bcf-842b-45c3-8d3c-c407bb3dbfe1")
 		(sheetname "/ch2/")
 		(sheetfile "../new_fretboard_rev4/new_fretboard_rev4.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "2" "1")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -1869,12 +1857,6 @@
 		(path "/5c82e5ae-0637-4409-b9e0-a359e6955a8d/2c7f486a-28c1-4ebb-a0c1-a585328b1b5f")
 		(sheetname "/ch5/")
 		(sheetfile "../new_fretboard_rev4/new_fretboard_rev4.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -2517,12 +2499,6 @@
 		(path "/8839fb32-55c9-4c8f-aeb7-879001525133/5e71d378-0c26-42b7-88d1-1abcc00c55af")
 		(sheetname "/ch4/")
 		(sheetfile "../new_fretboard_rev4/new_fretboard_rev4.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "2" "1")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -3193,12 +3169,6 @@
 		(path "/8839fb32-55c9-4c8f-aeb7-879001525133/d782a6fd-a0b0-4006-b1b2-e050480b752b")
 		(sheetname "/ch4/")
 		(sheetfile "../new_fretboard_rev4/new_fretboard_rev4.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "2" "1")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -3397,12 +3367,6 @@
 		(path "/9f872489-18c0-4951-b181-aa02cd021ee4/460db022-97e6-4364-ad78-6bda9653e637")
 		(sheetname "/ch3/")
 		(sheetfile "../new_fretboard_rev4/new_fretboard_rev4.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2" "3" "4" "5")
-			)
-		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -3710,12 +3674,6 @@
 		(path "/d81dbdcc-6717-4204-aeca-4e4d7aa8f7e3/460db022-97e6-4364-ad78-6bda9653e637")
 		(sheetname "/ch2/")
 		(sheetfile "../new_fretboard_rev4/new_fretboard_rev4.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2" "3" "4" "5")
-			)
-		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -3780,7 +3738,7 @@
 		)
 		(fp_poly
 			(pts
-				(xy 1.77 11.93) (xy -1.77 11.93) (xy -1.77 -1.77) (xy 1.77 -1.77)
+				(xy -1.77 -1.77) (xy 1.77 -1.77) (xy 1.77 11.93) (xy -1.77 11.93)
 			)
 			(stroke
 				(width 0.05)
@@ -3985,12 +3943,6 @@
 		(path "/2753a494-c163-4e11-8892-5bc01f1ebeeb")
 		(sheetname "/")
 		(sheetfile "new_fretboard_rev6.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -4646,12 +4598,6 @@
 		(path "/9f872489-18c0-4951-b181-aa02cd021ee4/006e32cd-d94c-458c-adfc-c67f959ab9c6")
 		(sheetname "/ch3/")
 		(sheetfile "../new_fretboard_rev4/new_fretboard_rev4.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "2" "1")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -4811,12 +4757,6 @@
 		(path "/3e5ab7a9-da32-4fd2-b5f9-8b06582eac70")
 		(sheetname "/")
 		(sheetfile "new_fretboard_rev6.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -5511,12 +5451,6 @@
 		(path "/d81dbdcc-6717-4204-aeca-4e4d7aa8f7e3/2c7f486a-28c1-4ebb-a0c1-a585328b1b5f")
 		(sheetname "/ch2/")
 		(sheetfile "../new_fretboard_rev4/new_fretboard_rev4.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -6237,12 +6171,6 @@
 		(path "/9f872489-18c0-4951-b181-aa02cd021ee4/09ad3df0-198a-4008-92c8-cb6c0595f8bb")
 		(sheetname "/ch3/")
 		(sheetfile "../new_fretboard_rev4/new_fretboard_rev4.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "2" "1")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -6859,12 +6787,6 @@
 		(path "/9f872489-18c0-4951-b181-aa02cd021ee4/f65a7fcb-997b-4e85-850b-261c890b29da")
 		(sheetname "/ch3/")
 		(sheetfile "../new_fretboard_rev4/new_fretboard_rev4.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "2" "1")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -7481,12 +7403,6 @@
 		(path "/5c82e5ae-0637-4409-b9e0-a359e6955a8d/ad5de48d-7943-427b-86c8-f0cbcace0b1d")
 		(sheetname "/ch5/")
 		(sheetfile "../new_fretboard_rev4/new_fretboard_rev4.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -7657,12 +7573,6 @@
 		(path "/bbac7201-0496-4e19-bf1d-e112e74b494f")
 		(sheetname "/")
 		(sheetfile "new_fretboard_rev6.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -8261,12 +8171,6 @@
 		(path "/b216f243-d852-4549-86f1-6812c8642313/f65a7fcb-997b-4e85-850b-261c890b29da")
 		(sheetname "/ch1/")
 		(sheetfile "../new_fretboard_rev4/new_fretboard_rev4.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "2" "1")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -8909,12 +8813,6 @@
 		(path "/5c82e5ae-0637-4409-b9e0-a359e6955a8d/5e71d378-0c26-42b7-88d1-1abcc00c55af")
 		(sheetname "/ch5/")
 		(sheetfile "../new_fretboard_rev4/new_fretboard_rev4.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "2" "1")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -9585,12 +9483,6 @@
 		(path "/9f872489-18c0-4951-b181-aa02cd021ee4/816a32ed-2907-411b-afc4-9ed8c543127a")
 		(sheetname "/ch3/")
 		(sheetfile "../new_fretboard_rev4/new_fretboard_rev4.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "2" "1")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -10300,12 +10192,6 @@
 		(path "/8839fb32-55c9-4c8f-aeb7-879001525133/09ad3df0-198a-4008-92c8-cb6c0595f8bb")
 		(sheetname "/ch4/")
 		(sheetfile "../new_fretboard_rev4/new_fretboard_rev4.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "2" "1")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -10948,12 +10834,6 @@
 		(path "/d81dbdcc-6717-4204-aeca-4e4d7aa8f7e3/e5fd5dc5-40bb-488a-b19e-c6211a022c82")
 		(sheetname "/ch2/")
 		(sheetfile "../new_fretboard_rev4/new_fretboard_rev4.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "2" "1")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -11152,12 +11032,6 @@
 		(path "/b216f243-d852-4549-86f1-6812c8642313/1ed1a4a0-2ecd-42f4-848c-c43781f8a159")
 		(sheetname "/ch1/")
 		(sheetfile "../new_fretboard_rev4/new_fretboard_rev4.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2" "3" "4" "5")
-			)
-		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -11222,7 +11096,7 @@
 		)
 		(fp_poly
 			(pts
-				(xy 1.77 11.93) (xy -1.77 11.93) (xy -1.77 -1.77) (xy 1.77 -1.77)
+				(xy -1.77 -1.77) (xy 1.77 -1.77) (xy 1.77 11.93) (xy -1.77 11.93)
 			)
 			(stroke
 				(width 0.05)
@@ -11834,12 +11708,6 @@
 		(path "/5c82e5ae-0637-4409-b9e0-a359e6955a8d/2f4b6bcf-842b-45c3-8d3c-c407bb3dbfe1")
 		(sheetname "/ch5/")
 		(sheetfile "../new_fretboard_rev4/new_fretboard_rev4.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "2" "1")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -12083,12 +11951,6 @@
 		(path "/d81dbdcc-6717-4204-aeca-4e4d7aa8f7e3/7eb16d58-6e9c-49aa-8794-c6a183a93e81")
 		(sheetname "/ch2/")
 		(sheetfile "../new_fretboard_rev4/new_fretboard_rev4.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(solder_mask_margin 0)
 		(solder_paste_margin 0)
 		(solder_paste_margin_ratio -0)
@@ -12119,9 +11981,9 @@
 			)
 		)
 		(pad "1" smd roundrect
-			(at 0.15 0)
+			(at 0.15 0 5.551115123e-17)
 			(size 0.25 0.127)
-			(layers "F.Cu" "F.Mask" "F.Paste")
+			(layers "F.Cu")
 			(roundrect_rratio 0.15)
 			(net "/ch2/SIN_A")
 			(pinfunction "1_1")
@@ -12129,9 +11991,9 @@
 			(uuid "59acdb92-df45-49aa-a21a-a90d885fd361")
 		)
 		(pad "2" smd roundrect
-			(at -0.21 0)
+			(at -0.21 0 5.551115123e-17)
 			(size 0.25 0.127)
-			(layers "F.Cu" "F.Mask" "F.Paste")
+			(layers "F.Cu")
 			(roundrect_rratio 0.15)
 			(net "GND1")
 			(pinfunction "2_2")
@@ -12652,12 +12514,6 @@
 		(path "/d81dbdcc-6717-4204-aeca-4e4d7aa8f7e3/412d275f-bf55-41f3-a8e8-ed9fe10d0f1a")
 		(sheetname "/ch2/")
 		(sheetfile "../new_fretboard_rev4/new_fretboard_rev4.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -13339,12 +13195,6 @@
 		(path "/8839fb32-55c9-4c8f-aeb7-879001525133/816a32ed-2907-411b-afc4-9ed8c543127a")
 		(sheetname "/ch4/")
 		(sheetfile "../new_fretboard_rev4/new_fretboard_rev4.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "2" "1")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -13504,12 +13354,6 @@
 		(path "/6fe2ff20-9cb2-4cb6-b61e-610ae21109f5")
 		(sheetname "/")
 		(sheetfile "new_fretboard_rev6.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -13829,12 +13673,6 @@
 		(path "/5c82e5ae-0637-4409-b9e0-a359e6955a8d/74a44bc3-daff-4a81-9dc9-08a5aa15f258")
 		(sheetname "/ch5/")
 		(sheetfile "../new_fretboard_rev4/new_fretboard_rev4.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "2" "1")
-			)
-		)
 		(solder_mask_margin 0)
 		(solder_paste_margin 0)
 		(solder_paste_margin_ratio -0)
@@ -13867,7 +13705,7 @@
 		(pad "1" smd roundrect
 			(at 0.15 0 270.67)
 			(size 0.25 0.127)
-			(layers "F.Cu" "F.Mask" "F.Paste")
+			(layers "F.Cu")
 			(roundrect_rratio 0.15)
 			(net "/ch5/OSC_CW_A")
 			(pinfunction "1_1")
@@ -13877,7 +13715,7 @@
 		(pad "2" smd roundrect
 			(at -0.21 0 270.67)
 			(size 0.25 0.127)
-			(layers "F.Cu" "F.Mask" "F.Paste")
+			(layers "F.Cu")
 			(roundrect_rratio 0.15)
 			(net "/ch5/OSC_RTN_A")
 			(pinfunction "2_2")
@@ -14359,12 +14197,6 @@
 		(path "/8839fb32-55c9-4c8f-aeb7-879001525133/2f4b6bcf-842b-45c3-8d3c-c407bb3dbfe1")
 		(sheetname "/ch4/")
 		(sheetfile "../new_fretboard_rev4/new_fretboard_rev4.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "2" "1")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -14865,12 +14697,6 @@
 		(path "/8839fb32-55c9-4c8f-aeb7-879001525133/4f2bf3c2-f404-4804-ab10-b9a3eb00fdaa")
 		(sheetname "/ch4/")
 		(sheetfile "../new_fretboard_rev4/new_fretboard_rev4.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2" "3" "4" "5" "6" "7" "14" "13" "12" "11" "10" "9" "8")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -15288,12 +15114,6 @@
 		(path "/5c82e5ae-0637-4409-b9e0-a359e6955a8d/1ed1a4a0-2ecd-42f4-848c-c43781f8a159")
 		(sheetname "/ch5/")
 		(sheetfile "../new_fretboard_rev4/new_fretboard_rev4.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2" "3" "4" "5")
-			)
-		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -15358,7 +15178,7 @@
 		)
 		(fp_poly
 			(pts
-				(xy 1.77 11.93) (xy -1.77 11.93) (xy -1.77 -1.77) (xy 1.77 -1.77)
+				(xy -1.77 -1.77) (xy 1.77 -1.77) (xy 1.77 11.93) (xy -1.77 11.93)
 			)
 			(stroke
 				(width 0.05)
@@ -15564,12 +15384,6 @@
 		(path "/a17180db-8a50-444f-bb12-b40c2ecc6377")
 		(sheetname "/")
 		(sheetfile "new_fretboard_rev6.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2" "3")
-			)
-		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -16327,12 +16141,6 @@
 		(path "/5c82e5ae-0637-4409-b9e0-a359e6955a8d/bd6fedac-37be-42b1-b49f-7f18746750ea")
 		(sheetname "/ch5/")
 		(sheetfile "../new_fretboard_rev4/new_fretboard_rev4.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "2" "1")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -16576,12 +16384,6 @@
 		(path "/8839fb32-55c9-4c8f-aeb7-879001525133/5f9cec31-08ea-42f8-b10f-8b6b84460c9e")
 		(sheetname "/ch4/")
 		(sheetfile "../new_fretboard_rev4/new_fretboard_rev4.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "2" "1")
-			)
-		)
 		(solder_mask_margin 0)
 		(solder_paste_margin 0)
 		(solder_paste_margin_ratio -0)
@@ -16614,7 +16416,7 @@
 		(pad "1" smd roundrect
 			(at 0.15 0 0.34)
 			(size 0.25 0.127)
-			(layers "F.Cu" "F.Mask" "F.Paste")
+			(layers "F.Cu")
 			(roundrect_rratio 0.15)
 			(net "/ch4/OSC_CCW_A")
 			(pinfunction "1_1")
@@ -16624,7 +16426,7 @@
 		(pad "2" smd roundrect
 			(at -0.21 0 0.34)
 			(size 0.25 0.127)
-			(layers "F.Cu" "F.Mask" "F.Paste")
+			(layers "F.Cu")
 			(roundrect_rratio 0.15)
 			(net "/ch4/OSC_RTN_A")
 			(pinfunction "2_2")
@@ -17145,12 +16947,6 @@
 		(path "/b216f243-d852-4549-86f1-6812c8642313/ad5de48d-7943-427b-86c8-f0cbcace0b1d")
 		(sheetname "/ch1/")
 		(sheetfile "../new_fretboard_rev4/new_fretboard_rev4.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -17405,12 +17201,6 @@
 		(path "/9f872489-18c0-4951-b181-aa02cd021ee4/905728c5-cef6-4359-82cf-5135b4504de3")
 		(sheetname "/ch3/")
 		(sheetfile "../new_fretboard_rev4/new_fretboard_rev4.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(solder_mask_margin 0)
 		(solder_paste_margin 0)
 		(solder_paste_margin_ratio -0)
@@ -17443,7 +17233,7 @@
 		(pad "1" smd roundrect
 			(at 0.15 0 0.34)
 			(size 0.25 0.127)
-			(layers "F.Cu" "F.Mask" "F.Paste")
+			(layers "F.Cu")
 			(roundrect_rratio 0.15)
 			(net "/ch3/COS_A")
 			(pinfunction "1_1")
@@ -17453,7 +17243,7 @@
 		(pad "2" smd roundrect
 			(at -0.21 0 0.34)
 			(size 0.25 0.127)
-			(layers "F.Cu" "F.Mask" "F.Paste")
+			(layers "F.Cu")
 			(roundrect_rratio 0.15)
 			(net "GND1")
 			(pinfunction "2_2")
@@ -18039,12 +17829,6 @@
 		(path "/b216f243-d852-4549-86f1-6812c8642313/d782a6fd-a0b0-4006-b1b2-e050480b752b")
 		(sheetname "/ch1/")
 		(sheetfile "../new_fretboard_rev4/new_fretboard_rev4.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "2" "1")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -18624,12 +18408,6 @@
 		(path "/b216f243-d852-4549-86f1-6812c8642313/006e32cd-d94c-458c-adfc-c67f959ab9c6")
 		(sheetname "/ch1/")
 		(sheetfile "../new_fretboard_rev4/new_fretboard_rev4.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "2" "1")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -19248,12 +19026,6 @@
 		(path "/8839fb32-55c9-4c8f-aeb7-879001525133/2c7f486a-28c1-4ebb-a0c1-a585328b1b5f")
 		(sheetname "/ch4/")
 		(sheetfile "../new_fretboard_rev4/new_fretboard_rev4.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -19935,12 +19707,6 @@
 		(path "/5c82e5ae-0637-4409-b9e0-a359e6955a8d/d782a6fd-a0b0-4006-b1b2-e050480b752b")
 		(sheetname "/ch5/")
 		(sheetfile "../new_fretboard_rev4/new_fretboard_rev4.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "2" "1")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -20650,12 +20416,6 @@
 		(path "/b216f243-d852-4549-86f1-6812c8642313/79ee3fc3-2555-4d26-85ec-55496955d3a4")
 		(sheetname "/ch1/")
 		(sheetfile "../new_fretboard_rev4/new_fretboard_rev4.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "2" "1")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -21167,12 +20927,6 @@
 		(path "/b216f243-d852-4549-86f1-6812c8642313/4f2bf3c2-f404-4804-ab10-b9a3eb00fdaa")
 		(sheetname "/ch1/")
 		(sheetfile "../new_fretboard_rev4/new_fretboard_rev4.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2" "3" "4" "5" "6" "7" "14" "13" "12" "11" "10" "9" "8")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -21635,12 +21389,6 @@
 		(path "/8839fb32-55c9-4c8f-aeb7-879001525133/7eb16d58-6e9c-49aa-8794-c6a183a93e81")
 		(sheetname "/ch4/")
 		(sheetfile "../new_fretboard_rev4/new_fretboard_rev4.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(solder_mask_margin 0)
 		(solder_paste_margin 0)
 		(solder_paste_margin_ratio -0)
@@ -21673,7 +21421,7 @@
 		(pad "1" smd roundrect
 			(at 0.15 0 0.68)
 			(size 0.25 0.127)
-			(layers "F.Cu" "F.Mask" "F.Paste")
+			(layers "F.Cu")
 			(roundrect_rratio 0.15)
 			(net "/ch4/SIN_A")
 			(pinfunction "1_1")
@@ -21683,7 +21431,7 @@
 		(pad "2" smd roundrect
 			(at -0.21 0 0.68)
 			(size 0.25 0.127)
-			(layers "F.Cu" "F.Mask" "F.Paste")
+			(layers "F.Cu")
 			(roundrect_rratio 0.15)
 			(net "GND1")
 			(pinfunction "2_2")
@@ -22269,12 +22017,6 @@
 		(path "/d81dbdcc-6717-4204-aeca-4e4d7aa8f7e3/d782a6fd-a0b0-4006-b1b2-e050480b752b")
 		(sheetname "/ch2/")
 		(sheetfile "../new_fretboard_rev4/new_fretboard_rev4.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "2" "1")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -22518,12 +22260,6 @@
 		(path "/d81dbdcc-6717-4204-aeca-4e4d7aa8f7e3/905728c5-cef6-4359-82cf-5135b4504de3")
 		(sheetname "/ch2/")
 		(sheetfile "../new_fretboard_rev4/new_fretboard_rev4.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(solder_mask_margin 0)
 		(solder_paste_margin 0)
 		(solder_paste_margin_ratio -0)
@@ -22554,9 +22290,9 @@
 			)
 		)
 		(pad "1" smd roundrect
-			(at 0.15 0)
+			(at 0.15 0 5.551115123e-17)
 			(size 0.25 0.127)
-			(layers "F.Cu" "F.Mask" "F.Paste")
+			(layers "F.Cu")
 			(roundrect_rratio 0.15)
 			(net "/ch2/COS_A")
 			(pinfunction "1_1")
@@ -22564,9 +22300,9 @@
 			(uuid "d856f46f-f32c-431c-bb30-826ba1457055")
 		)
 		(pad "2" smd roundrect
-			(at -0.21 0)
+			(at -0.21 0 5.551115123e-17)
 			(size 0.25 0.127)
-			(layers "F.Cu" "F.Mask" "F.Paste")
+			(layers "F.Cu")
 			(roundrect_rratio 0.15)
 			(net "GND1")
 			(pinfunction "2_2")
@@ -22725,12 +22461,6 @@
 		(path "/9f872489-18c0-4951-b181-aa02cd021ee4/5f9cec31-08ea-42f8-b10f-8b6b84460c9e")
 		(sheetname "/ch3/")
 		(sheetfile "../new_fretboard_rev4/new_fretboard_rev4.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "2" "1")
-			)
-		)
 		(solder_mask_margin 0)
 		(solder_paste_margin 0)
 		(solder_paste_margin_ratio -0)
@@ -22763,7 +22493,7 @@
 		(pad "1" smd roundrect
 			(at 0.15 0)
 			(size 0.25 0.127)
-			(layers "F.Cu" "F.Mask" "F.Paste")
+			(layers "F.Cu")
 			(roundrect_rratio 0.15)
 			(net "/ch3/OSC_CCW_A")
 			(pinfunction "1_1")
@@ -22773,7 +22503,7 @@
 		(pad "2" smd roundrect
 			(at -0.21 0)
 			(size 0.25 0.127)
-			(layers "F.Cu" "F.Mask" "F.Paste")
+			(layers "F.Cu")
 			(roundrect_rratio 0.15)
 			(net "/ch3/OSC_RTN_A")
 			(pinfunction "2_2")
@@ -23294,12 +23024,6 @@
 		(path "/d81dbdcc-6717-4204-aeca-4e4d7aa8f7e3/a990ca55-e803-48f4-aaaf-6680fb8c6c7a")
 		(sheetname "/ch2/")
 		(sheetfile "../new_fretboard_rev4/new_fretboard_rev4.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -23981,12 +23705,6 @@
 		(path "/b216f243-d852-4549-86f1-6812c8642313/bd6fedac-37be-42b1-b49f-7f18746750ea")
 		(sheetname "/ch1/")
 		(sheetfile "../new_fretboard_rev4/new_fretboard_rev4.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "2" "1")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -24230,17 +23948,11 @@
 		(path "/b216f243-d852-4549-86f1-6812c8642313/7eb16d58-6e9c-49aa-8794-c6a183a93e81")
 		(sheetname "/ch1/")
 		(sheetfile "../new_fretboard_rev4/new_fretboard_rev4.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(solder_mask_margin 0)
 		(solder_paste_margin 0)
 		(solder_paste_margin_ratio -0)
 		(clearance 0)
-		(attr smd)
+		(attr smd allow_missing_courtyard)
 		(net_tie_pad_groups "1, 2")
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -24268,7 +23980,7 @@
 		(pad "1" smd roundrect
 			(at 0.15 0 359.33)
 			(size 0.25 0.127)
-			(layers "F.Cu" "F.Mask" "F.Paste")
+			(layers "F.Cu")
 			(roundrect_rratio 0.15)
 			(net "/ch1/SIN_A")
 			(pinfunction "1_1")
@@ -24278,7 +23990,7 @@
 		(pad "2" smd roundrect
 			(at -0.21 0 359.33)
 			(size 0.25 0.127)
-			(layers "F.Cu" "F.Mask" "F.Paste")
+			(layers "F.Cu")
 			(roundrect_rratio 0.15)
 			(net "GND1")
 			(pinfunction "2_2")
@@ -24760,12 +24472,6 @@
 		(path "/b216f243-d852-4549-86f1-6812c8642313/2f4b6bcf-842b-45c3-8d3c-c407bb3dbfe1")
 		(sheetname "/ch1/")
 		(sheetfile "../new_fretboard_rev4/new_fretboard_rev4.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "2" "1")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -24925,12 +24631,6 @@
 		(path "/8d8860d7-5be0-4e51-88cd-47c38a428a7a")
 		(sheetname "/")
 		(sheetfile "new_fretboard_rev6.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -25573,12 +25273,6 @@
 		(path "/d81dbdcc-6717-4204-aeca-4e4d7aa8f7e3/f4dad0ea-cffe-4221-818c-2da3a832af92")
 		(sheetname "/ch2/")
 		(sheetfile "../new_fretboard_rev4/new_fretboard_rev4.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "2" "1")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -26184,12 +25878,6 @@
 		(path "/5c82e5ae-0637-4409-b9e0-a359e6955a8d/a990ca55-e803-48f4-aaaf-6680fb8c6c7a")
 		(sheetname "/ch5/")
 		(sheetfile "../new_fretboard_rev4/new_fretboard_rev4.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -26360,12 +26048,6 @@
 		(path "/c62ba5ad-dcdd-4c4d-9b82-9846550b7055")
 		(sheetname "/")
 		(sheetfile "new_fretboard_rev6.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -27151,12 +26833,6 @@
 		(path "/5c82e5ae-0637-4409-b9e0-a359e6955a8d/09ad3df0-198a-4008-92c8-cb6c0595f8bb")
 		(sheetname "/ch5/")
 		(sheetfile "../new_fretboard_rev4/new_fretboard_rev4.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "2" "1")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -27411,12 +27087,6 @@
 		(path "/9f872489-18c0-4951-b181-aa02cd021ee4/74a44bc3-daff-4a81-9dc9-08a5aa15f258")
 		(sheetname "/ch3/")
 		(sheetfile "../new_fretboard_rev4/new_fretboard_rev4.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "2" "1")
-			)
-		)
 		(solder_mask_margin 0)
 		(solder_paste_margin 0)
 		(solder_paste_margin_ratio -0)
@@ -27449,7 +27119,7 @@
 		(pad "1" smd roundrect
 			(at 0.15 0 270)
 			(size 0.25 0.127)
-			(layers "F.Cu" "F.Mask" "F.Paste")
+			(layers "F.Cu")
 			(roundrect_rratio 0.15)
 			(net "/ch3/OSC_CW_A")
 			(pinfunction "1_1")
@@ -27459,7 +27129,7 @@
 		(pad "2" smd roundrect
 			(at -0.21 0 270)
 			(size 0.25 0.127)
-			(layers "F.Cu" "F.Mask" "F.Paste")
+			(layers "F.Cu")
 			(roundrect_rratio 0.15)
 			(net "/ch3/OSC_RTN_A")
 			(pinfunction "2_2")
@@ -28045,12 +27715,6 @@
 		(path "/9f872489-18c0-4951-b181-aa02cd021ee4/884602f6-3238-4a66-a128-80f54438dec2")
 		(sheetname "/ch3/")
 		(sheetfile "../new_fretboard_rev4/new_fretboard_rev4.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "2" "1")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -28630,12 +28294,6 @@
 		(path "/8839fb32-55c9-4c8f-aeb7-879001525133/006e32cd-d94c-458c-adfc-c67f959ab9c6")
 		(sheetname "/ch4/")
 		(sheetfile "../new_fretboard_rev4/new_fretboard_rev4.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "2" "1")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -29241,12 +28899,6 @@
 		(path "/8839fb32-55c9-4c8f-aeb7-879001525133/ad5de48d-7943-427b-86c8-f0cbcace0b1d")
 		(sheetname "/ch4/")
 		(sheetfile "../new_fretboard_rev4/new_fretboard_rev4.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -29889,12 +29541,6 @@
 		(path "/9f872489-18c0-4951-b181-aa02cd021ee4/5e71d378-0c26-42b7-88d1-1abcc00c55af")
 		(sheetname "/ch3/")
 		(sheetfile "../new_fretboard_rev4/new_fretboard_rev4.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "2" "1")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -30046,15 +29692,6 @@
 		(path "/45fe4317-8e52-4b44-a711-eefafb470fd6")
 		(sheetname "/")
 		(sheetfile "new_fretboard_rev6.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "14" "15" "22" "23" "24" "25" "26" "27" "28" "29" "30" "31" "32"
-					"33" "34" "35" "36" "37" "39" "40" "38" "20" "21" "19" "18" "17" "16"
-					"13" "12" "11" "10" "9" "8" "7" "6" "5" "4" "3" "2" "1"
-				)
-			)
-		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -30911,12 +30548,6 @@
 		(path "/5c82e5ae-0637-4409-b9e0-a359e6955a8d/5f9cec31-08ea-42f8-b10f-8b6b84460c9e")
 		(sheetname "/ch5/")
 		(sheetfile "../new_fretboard_rev4/new_fretboard_rev4.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "2" "1")
-			)
-		)
 		(solder_mask_margin 0)
 		(solder_paste_margin 0)
 		(solder_paste_margin_ratio -0)
@@ -30949,7 +30580,7 @@
 		(pad "1" smd roundrect
 			(at 0.15 0 0.67)
 			(size 0.25 0.127)
-			(layers "F.Cu" "F.Mask" "F.Paste")
+			(layers "F.Cu")
 			(roundrect_rratio 0.15)
 			(net "/ch5/OSC_CCW_A")
 			(pinfunction "1_1")
@@ -30959,7 +30590,7 @@
 		(pad "2" smd roundrect
 			(at -0.21 0 0.67)
 			(size 0.25 0.127)
-			(layers "F.Cu" "F.Mask" "F.Paste")
+			(layers "F.Cu")
 			(roundrect_rratio 0.15)
 			(net "/ch5/OSC_RTN_A")
 			(pinfunction "2_2")
@@ -31454,12 +31085,6 @@
 		(path "/5c82e5ae-0637-4409-b9e0-a359e6955a8d/c0bdeb93-cdbf-4a6a-9d39-ae1d86ecc1f4")
 		(sheetname "/ch5/")
 		(sheetfile "../new_fretboard_rev4/new_fretboard_rev4.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "2" "1")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -32091,12 +31716,6 @@
 		(path "/d81dbdcc-6717-4204-aeca-4e4d7aa8f7e3/5e71d378-0c26-42b7-88d1-1abcc00c55af")
 		(sheetname "/ch2/")
 		(sheetfile "../new_fretboard_rev4/new_fretboard_rev4.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "2" "1")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -32767,12 +32386,6 @@
 		(path "/8839fb32-55c9-4c8f-aeb7-879001525133/884602f6-3238-4a66-a128-80f54438dec2")
 		(sheetname "/ch4/")
 		(sheetfile "../new_fretboard_rev4/new_fretboard_rev4.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "2" "1")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -33482,12 +33095,6 @@
 		(path "/b216f243-d852-4549-86f1-6812c8642313/09ad3df0-198a-4008-92c8-cb6c0595f8bb")
 		(sheetname "/ch1/")
 		(sheetfile "../new_fretboard_rev4/new_fretboard_rev4.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "2" "1")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -34117,12 +33724,6 @@
 		(path "/b216f243-d852-4549-86f1-6812c8642313/2c7f486a-28c1-4ebb-a0c1-a585328b1b5f")
 		(sheetname "/ch1/")
 		(sheetfile "../new_fretboard_rev4/new_fretboard_rev4.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -34804,12 +34405,6 @@
 		(path "/d81dbdcc-6717-4204-aeca-4e4d7aa8f7e3/884602f6-3238-4a66-a128-80f54438dec2")
 		(sheetname "/ch2/")
 		(sheetfile "../new_fretboard_rev4/new_fretboard_rev4.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "2" "1")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -35441,12 +35036,6 @@
 		(path "/5c82e5ae-0637-4409-b9e0-a359e6955a8d/e5fd5dc5-40bb-488a-b19e-c6211a022c82")
 		(sheetname "/ch5/")
 		(sheetfile "../new_fretboard_rev4/new_fretboard_rev4.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "2" "1")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -36078,12 +35667,6 @@
 		(path "/9f872489-18c0-4951-b181-aa02cd021ee4/e5fd5dc5-40bb-488a-b19e-c6211a022c82")
 		(sheetname "/ch3/")
 		(sheetfile "../new_fretboard_rev4/new_fretboard_rev4.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "2" "1")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -36584,12 +36167,6 @@
 		(path "/5c82e5ae-0637-4409-b9e0-a359e6955a8d/4f2bf3c2-f404-4804-ab10-b9a3eb00fdaa")
 		(sheetname "/ch5/")
 		(sheetfile "../new_fretboard_rev4/new_fretboard_rev4.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2" "3" "4" "5" "6" "7" "14" "13" "12" "11" "10" "9" "8")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -37052,17 +36629,11 @@
 		(path "/b216f243-d852-4549-86f1-6812c8642313/5f9cec31-08ea-42f8-b10f-8b6b84460c9e")
 		(sheetname "/ch1/")
 		(sheetfile "../new_fretboard_rev4/new_fretboard_rev4.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "2" "1")
-			)
-		)
 		(solder_mask_margin 0)
 		(solder_paste_margin 0)
 		(solder_paste_margin_ratio -0)
 		(clearance 0)
-		(attr smd)
+		(attr smd allow_missing_courtyard)
 		(net_tie_pad_groups "1, 2")
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -37090,7 +36661,7 @@
 		(pad "1" smd roundrect
 			(at 0.15 0 359.33)
 			(size 0.25 0.127)
-			(layers "F.Cu" "F.Mask" "F.Paste")
+			(layers "F.Cu")
 			(roundrect_rratio 0.15)
 			(net "/ch1/OSC_CCW_A")
 			(pinfunction "1_1")
@@ -37100,7 +36671,7 @@
 		(pad "2" smd roundrect
 			(at -0.21 0 359.33)
 			(size 0.25 0.127)
-			(layers "F.Cu" "F.Mask" "F.Paste")
+			(layers "F.Cu")
 			(roundrect_rratio 0.15)
 			(net "/ch1/OSC_RTN_A")
 			(pinfunction "2_2")
@@ -37214,12 +36785,6 @@
 		(path "/0d93c060-1f97-4e66-b4c4-e37e17af9ca6")
 		(sheetname "/")
 		(sheetfile "new_fretboard_rev6.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2" "3" "4")
-			)
-		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -37991,12 +37556,6 @@
 		(path "/b216f243-d852-4549-86f1-6812c8642313/b89d633a-3ddf-470d-af9a-7f70353c2896")
 		(sheetname "/ch1/")
 		(sheetfile "../new_fretboard_rev4/new_fretboard_rev4.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "2" "1")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -38602,12 +38161,6 @@
 		(path "/8839fb32-55c9-4c8f-aeb7-879001525133/f65a7fcb-997b-4e85-850b-261c890b29da")
 		(sheetname "/ch4/")
 		(sheetfile "../new_fretboard_rev4/new_fretboard_rev4.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "2" "1")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -39289,12 +38842,6 @@
 		(path "/b216f243-d852-4549-86f1-6812c8642313/884602f6-3238-4a66-a128-80f54438dec2")
 		(sheetname "/ch1/")
 		(sheetfile "../new_fretboard_rev4/new_fretboard_rev4.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "2" "1")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -39538,12 +39085,6 @@
 		(path "/8839fb32-55c9-4c8f-aeb7-879001525133/74a44bc3-daff-4a81-9dc9-08a5aa15f258")
 		(sheetname "/ch4/")
 		(sheetfile "../new_fretboard_rev4/new_fretboard_rev4.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "2" "1")
-			)
-		)
 		(solder_mask_margin 0)
 		(solder_paste_margin 0)
 		(solder_paste_margin_ratio -0)
@@ -39576,7 +39117,7 @@
 		(pad "1" smd roundrect
 			(at 0.15 0 270.34)
 			(size 0.25 0.127)
-			(layers "F.Cu" "F.Mask" "F.Paste")
+			(layers "F.Cu")
 			(roundrect_rratio 0.15)
 			(net "/ch4/OSC_CW_A")
 			(pinfunction "1_1")
@@ -39586,7 +39127,7 @@
 		(pad "2" smd roundrect
 			(at -0.21 0 270.34)
 			(size 0.25 0.127)
-			(layers "F.Cu" "F.Mask" "F.Paste")
+			(layers "F.Cu")
 			(roundrect_rratio 0.15)
 			(net "/ch4/OSC_RTN_A")
 			(pinfunction "2_2")
@@ -40002,12 +39543,6 @@
 		(path "/d81dbdcc-6717-4204-aeca-4e4d7aa8f7e3/4f2bf3c2-f404-4804-ab10-b9a3eb00fdaa")
 		(sheetname "/ch2/")
 		(sheetfile "../new_fretboard_rev4/new_fretboard_rev4.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2" "3" "4" "5" "6" "7" "14" "13" "12" "11" "10" "9" "8")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -40806,12 +40341,6 @@
 		(path "/b216f243-d852-4549-86f1-6812c8642313/c0bdeb93-cdbf-4a6a-9d39-ae1d86ecc1f4")
 		(sheetname "/ch1/")
 		(sheetfile "../new_fretboard_rev4/new_fretboard_rev4.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "2" "1")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -41417,12 +40946,6 @@
 		(path "/9f872489-18c0-4951-b181-aa02cd021ee4/412d275f-bf55-41f3-a8e8-ed9fe10d0f1a")
 		(sheetname "/ch3/")
 		(sheetfile "../new_fretboard_rev4/new_fretboard_rev4.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -42000,12 +41523,6 @@
 		(path "/5c82e5ae-0637-4409-b9e0-a359e6955a8d/f4dad0ea-cffe-4221-818c-2da3a832af92")
 		(sheetname "/ch5/")
 		(sheetfile "../new_fretboard_rev4/new_fretboard_rev4.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "2" "1")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -42204,12 +41721,6 @@
 		(path "/8839fb32-55c9-4c8f-aeb7-879001525133/1ed1a4a0-2ecd-42f4-848c-c43781f8a159")
 		(sheetname "/ch4/")
 		(sheetfile "../new_fretboard_rev4/new_fretboard_rev4.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2" "3" "4" "5")
-			)
-		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -42274,7 +41785,7 @@
 		)
 		(fp_poly
 			(pts
-				(xy 1.77 11.93) (xy -1.77 11.93) (xy -1.77 -1.77) (xy 1.77 -1.77)
+				(xy -1.77 -1.77) (xy 1.77 -1.77) (xy 1.77 11.93) (xy -1.77 11.93)
 			)
 			(stroke
 				(width 0.05)
@@ -42518,12 +42029,6 @@
 		(path "/d81dbdcc-6717-4204-aeca-4e4d7aa8f7e3/1ed1a4a0-2ecd-42f4-848c-c43781f8a159")
 		(sheetname "/ch2/")
 		(sheetfile "../new_fretboard_rev4/new_fretboard_rev4.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2" "3" "4" "5")
-			)
-		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -42588,7 +42093,7 @@
 		)
 		(fp_poly
 			(pts
-				(xy 1.77 11.93) (xy -1.77 11.93) (xy -1.77 -1.77) (xy 1.77 -1.77)
+				(xy -1.77 -1.77) (xy 1.77 -1.77) (xy 1.77 11.93) (xy -1.77 11.93)
 			)
 			(stroke
 				(width 0.05)
@@ -43304,12 +42809,6 @@
 		(path "/9f872489-18c0-4951-b181-aa02cd021ee4/d782a6fd-a0b0-4006-b1b2-e050480b752b")
 		(sheetname "/ch3/")
 		(sheetfile "../new_fretboard_rev4/new_fretboard_rev4.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "2" "1")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -43553,12 +43052,6 @@
 		(path "/5c82e5ae-0637-4409-b9e0-a359e6955a8d/7eb16d58-6e9c-49aa-8794-c6a183a93e81")
 		(sheetname "/ch5/")
 		(sheetfile "../new_fretboard_rev4/new_fretboard_rev4.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(solder_mask_margin 0)
 		(solder_paste_margin 0)
 		(solder_paste_margin_ratio -0)
@@ -43567,7 +43060,7 @@
 		(net_tie_pad_groups "1, 2")
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
-			(start -0.210002 0)
+			(start -0.21 0)
 			(end 0.15 0)
 			(stroke
 				(width 0.127)
@@ -43591,7 +43084,7 @@
 		(pad "1" smd roundrect
 			(at 0.15 0 1.01)
 			(size 0.25 0.127)
-			(layers "F.Cu" "F.Mask" "F.Paste")
+			(layers "F.Cu")
 			(roundrect_rratio 0.15)
 			(net "/ch5/SIN_A")
 			(pinfunction "1_1")
@@ -43599,9 +43092,9 @@
 			(uuid "c8aaf8d1-33d0-4591-a836-4e39aaa9cde9")
 		)
 		(pad "2" smd roundrect
-			(at -0.210002 0 1.01)
+			(at -0.21 0 1.01)
 			(size 0.25 0.127)
-			(layers "F.Cu" "F.Mask" "F.Paste")
+			(layers "F.Cu")
 			(roundrect_rratio 0.15)
 			(net "GND1")
 			(pinfunction "2_2")
@@ -44148,12 +43641,6 @@
 		(path "/b216f243-d852-4549-86f1-6812c8642313/e5fd5dc5-40bb-488a-b19e-c6211a022c82")
 		(sheetname "/ch1/")
 		(sheetfile "../new_fretboard_rev4/new_fretboard_rev4.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "2" "1")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -44759,12 +44246,6 @@
 		(path "/b216f243-d852-4549-86f1-6812c8642313/a990ca55-e803-48f4-aaaf-6680fb8c6c7a")
 		(sheetname "/ch1/")
 		(sheetfile "../new_fretboard_rev4/new_fretboard_rev4.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -44935,12 +44416,6 @@
 		(path "/3cac8088-83df-483e-b42b-acdb8cb6dff1")
 		(sheetname "/")
 		(sheetfile "new_fretboard_rev6.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -45177,12 +44652,6 @@
 		(path "/d81dbdcc-6717-4204-aeca-4e4d7aa8f7e3/5f9cec31-08ea-42f8-b10f-8b6b84460c9e")
 		(sheetname "/ch2/")
 		(sheetfile "../new_fretboard_rev4/new_fretboard_rev4.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "2" "1")
-			)
-		)
 		(solder_mask_margin 0)
 		(solder_paste_margin 0)
 		(solder_paste_margin_ratio -0)
@@ -45213,9 +44682,9 @@
 			)
 		)
 		(pad "1" smd roundrect
-			(at 0.15 0)
+			(at 0.15 0 5.551115123e-17)
 			(size 0.25 0.127)
-			(layers "F.Cu" "F.Mask" "F.Paste")
+			(layers "F.Cu")
 			(roundrect_rratio 0.15)
 			(net "/ch2/OSC_CCW_A")
 			(pinfunction "1_1")
@@ -45223,9 +44692,9 @@
 			(uuid "abfb380e-bdc0-48fb-b8da-d39cdf38c2f6")
 		)
 		(pad "2" smd roundrect
-			(at -0.21 0)
+			(at -0.21 0 5.551115123e-17)
 			(size 0.25 0.127)
-			(layers "F.Cu" "F.Mask" "F.Paste")
+			(layers "F.Cu")
 			(roundrect_rratio 0.15)
 			(net "/ch2/OSC_RTN_A")
 			(pinfunction "2_2")
@@ -45301,12 +44770,6 @@
 		(path "/2967b38d-f101-461c-a585-e9ffc25f6609")
 		(sheetname "/")
 		(sheetfile "new_fretboard_rev6.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins)
-			)
-		)
 		(attr exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_circle
@@ -45418,12 +44881,6 @@
 		(path "/bd713c27-dd3e-44da-8613-24575a43d68f")
 		(sheetname "/")
 		(sheetfile "new_fretboard_rev6.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins)
-			)
-		)
 		(attr exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_circle
@@ -46045,12 +45502,6 @@
 		(path "/5c82e5ae-0637-4409-b9e0-a359e6955a8d/884602f6-3238-4a66-a128-80f54438dec2")
 		(sheetname "/ch5/")
 		(sheetfile "../new_fretboard_rev4/new_fretboard_rev4.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "2" "1")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -46682,12 +46133,6 @@
 		(path "/8839fb32-55c9-4c8f-aeb7-879001525133/e5fd5dc5-40bb-488a-b19e-c6211a022c82")
 		(sheetname "/ch4/")
 		(sheetfile "../new_fretboard_rev4/new_fretboard_rev4.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "2" "1")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -47293,12 +46738,6 @@
 		(path "/9f872489-18c0-4951-b181-aa02cd021ee4/ad5de48d-7943-427b-86c8-f0cbcace0b1d")
 		(sheetname "/ch3/")
 		(sheetfile "../new_fretboard_rev4/new_fretboard_rev4.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -47980,12 +47419,6 @@
 		(path "/8839fb32-55c9-4c8f-aeb7-879001525133/bd6fedac-37be-42b1-b49f-7f18746750ea")
 		(sheetname "/ch4/")
 		(sheetfile "../new_fretboard_rev4/new_fretboard_rev4.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "2" "1")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -48695,12 +48128,6 @@
 		(path "/d81dbdcc-6717-4204-aeca-4e4d7aa8f7e3/79ee3fc3-2555-4d26-85ec-55496955d3a4")
 		(sheetname "/ch2/")
 		(sheetfile "../new_fretboard_rev4/new_fretboard_rev4.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "2" "1")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -48872,12 +48299,6 @@
 		(path "/28b4782d-c5a0-407c-b284-4064ed179b17")
 		(sheetname "/")
 		(sheetfile "new_fretboard_rev6.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1")
-			)
-		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -49593,12 +49014,6 @@
 		(path "/b216f243-d852-4549-86f1-6812c8642313/5e71d378-0c26-42b7-88d1-1abcc00c55af")
 		(sheetname "/ch1/")
 		(sheetfile "../new_fretboard_rev4/new_fretboard_rev4.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "2" "1")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -50308,12 +49723,6 @@
 		(path "/9f872489-18c0-4951-b181-aa02cd021ee4/79ee3fc3-2555-4d26-85ec-55496955d3a4")
 		(sheetname "/ch3/")
 		(sheetfile "../new_fretboard_rev4/new_fretboard_rev4.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "2" "1")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -50904,12 +50313,6 @@
 		(path "/d81dbdcc-6717-4204-aeca-4e4d7aa8f7e3/c0bdeb93-cdbf-4a6a-9d39-ae1d86ecc1f4")
 		(sheetname "/ch2/")
 		(sheetfile "../new_fretboard_rev4/new_fretboard_rev4.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "2" "1")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -51108,12 +50511,6 @@
 		(path "/8839fb32-55c9-4c8f-aeb7-879001525133/460db022-97e6-4364-ad78-6bda9653e637")
 		(sheetname "/ch4/")
 		(sheetfile "../new_fretboard_rev4/new_fretboard_rev4.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2" "3" "4" "5")
-			)
-		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -51178,7 +50575,7 @@
 		)
 		(fp_poly
 			(pts
-				(xy 1.77 11.93) (xy -1.77 11.93) (xy -1.77 -1.77) (xy 1.77 -1.77)
+				(xy -1.77 -1.77) (xy 1.77 -1.77) (xy 1.77 11.93) (xy -1.77 11.93)
 			)
 			(stroke
 				(width 0.05)
@@ -51422,12 +50819,6 @@
 		(path "/9f872489-18c0-4951-b181-aa02cd021ee4/1ed1a4a0-2ecd-42f4-848c-c43781f8a159")
 		(sheetname "/ch3/")
 		(sheetfile "../new_fretboard_rev4/new_fretboard_rev4.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2" "3" "4" "5")
-			)
-		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -51697,12 +51088,6 @@
 		(path "/4f5a5e5c-0a0f-46a9-9724-a041b5c63b78")
 		(sheetname "/")
 		(sheetfile "new_fretboard_rev6.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins)
-			)
-		)
 		(attr exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_circle
@@ -52324,12 +51709,6 @@
 		(path "/5c82e5ae-0637-4409-b9e0-a359e6955a8d/816a32ed-2907-411b-afc4-9ed8c543127a")
 		(sheetname "/ch5/")
 		(sheetfile "../new_fretboard_rev4/new_fretboard_rev4.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "2" "1")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -52909,12 +52288,6 @@
 		(path "/8839fb32-55c9-4c8f-aeb7-879001525133/c0bdeb93-cdbf-4a6a-9d39-ae1d86ecc1f4")
 		(sheetname "/ch4/")
 		(sheetfile "../new_fretboard_rev4/new_fretboard_rev4.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "2" "1")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -53585,12 +52958,6 @@
 		(path "/9f872489-18c0-4951-b181-aa02cd021ee4/bd6fedac-37be-42b1-b49f-7f18746750ea")
 		(sheetname "/ch3/")
 		(sheetfile "../new_fretboard_rev4/new_fretboard_rev4.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "2" "1")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -53834,12 +53201,6 @@
 		(path "/5c82e5ae-0637-4409-b9e0-a359e6955a8d/905728c5-cef6-4359-82cf-5135b4504de3")
 		(sheetname "/ch5/")
 		(sheetfile "../new_fretboard_rev4/new_fretboard_rev4.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(solder_mask_margin 0)
 		(solder_paste_margin 0)
 		(solder_paste_margin_ratio -0)
@@ -53848,7 +53209,7 @@
 		(net_tie_pad_groups "1, 2")
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
-			(start -0.210002 0)
+			(start -0.21 0)
 			(end 0.15 0)
 			(stroke
 				(width 0.127)
@@ -53872,7 +53233,7 @@
 		(pad "1" smd roundrect
 			(at 0.15 0 1.01)
 			(size 0.25 0.127)
-			(layers "F.Cu" "F.Mask" "F.Paste")
+			(layers "F.Cu")
 			(roundrect_rratio 0.15)
 			(net "/ch5/COS_A")
 			(pinfunction "1_1")
@@ -53880,9 +53241,9 @@
 			(uuid "28ce2524-9bdf-4921-965c-560d0a1300fb")
 		)
 		(pad "2" smd roundrect
-			(at -0.210002 0 1.01)
+			(at -0.21 0 1.01)
 			(size 0.25 0.127)
-			(layers "F.Cu" "F.Mask" "F.Paste")
+			(layers "F.Cu")
 			(roundrect_rratio 0.15)
 			(net "GND1")
 			(pinfunction "2_2")
@@ -54468,12 +53829,6 @@
 		(path "/b216f243-d852-4549-86f1-6812c8642313/816a32ed-2907-411b-afc4-9ed8c543127a")
 		(sheetname "/ch1/")
 		(sheetfile "../new_fretboard_rev4/new_fretboard_rev4.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "2" "1")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -54717,12 +54072,6 @@
 		(path "/8839fb32-55c9-4c8f-aeb7-879001525133/905728c5-cef6-4359-82cf-5135b4504de3")
 		(sheetname "/ch4/")
 		(sheetfile "../new_fretboard_rev4/new_fretboard_rev4.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(solder_mask_margin 0)
 		(solder_paste_margin 0)
 		(solder_paste_margin_ratio -0)
@@ -54755,7 +54104,7 @@
 		(pad "1" smd roundrect
 			(at 0.15 0 0.68)
 			(size 0.25 0.127)
-			(layers "F.Cu" "F.Mask" "F.Paste")
+			(layers "F.Cu")
 			(roundrect_rratio 0.15)
 			(net "/ch4/COS_A")
 			(pinfunction "1_1")
@@ -54765,7 +54114,7 @@
 		(pad "2" smd roundrect
 			(at -0.21 0 0.68)
 			(size 0.25 0.127)
-			(layers "F.Cu" "F.Mask" "F.Paste")
+			(layers "F.Cu")
 			(roundrect_rratio 0.15)
 			(net "GND1")
 			(pinfunction "2_2")
@@ -55351,12 +54700,6 @@
 		(path "/9f872489-18c0-4951-b181-aa02cd021ee4/b89d633a-3ddf-470d-af9a-7f70353c2896")
 		(sheetname "/ch3/")
 		(sheetfile "../new_fretboard_rev4/new_fretboard_rev4.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "2" "1")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -56027,12 +55370,6 @@
 		(path "/d81dbdcc-6717-4204-aeca-4e4d7aa8f7e3/816a32ed-2907-411b-afc4-9ed8c543127a")
 		(sheetname "/ch2/")
 		(sheetfile "../new_fretboard_rev4/new_fretboard_rev4.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "2" "1")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -56231,12 +55568,6 @@
 		(path "/b216f243-d852-4549-86f1-6812c8642313/460db022-97e6-4364-ad78-6bda9653e637")
 		(sheetname "/ch1/")
 		(sheetfile "../new_fretboard_rev4/new_fretboard_rev4.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2" "3" "4" "5")
-			)
-		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -56301,7 +55632,7 @@
 		)
 		(fp_poly
 			(pts
-				(xy 1.77 11.93) (xy -1.77 11.93) (xy -1.77 -1.77) (xy 1.77 -1.77)
+				(xy -1.77 -1.77) (xy 1.77 -1.77) (xy 1.77 11.93) (xy -1.77 11.93)
 			)
 			(stroke
 				(width 0.05)
@@ -56506,12 +55837,6 @@
 		(path "/d9aa40ae-9a52-4387-b782-0ce5221b9d73")
 		(sheetname "/")
 		(sheetfile "new_fretboard_rev6.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2" "3")
-			)
-		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -57204,12 +56529,6 @@
 		(path "/5c82e5ae-0637-4409-b9e0-a359e6955a8d/412d275f-bf55-41f3-a8e8-ed9fe10d0f1a")
 		(sheetname "/ch5/")
 		(sheetfile "../new_fretboard_rev4/new_fretboard_rev4.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -57930,12 +57249,6 @@
 		(path "/d81dbdcc-6717-4204-aeca-4e4d7aa8f7e3/09ad3df0-198a-4008-92c8-cb6c0595f8bb")
 		(sheetname "/ch2/")
 		(sheetfile "../new_fretboard_rev4/new_fretboard_rev4.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "2" "1")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -58617,12 +57930,6 @@
 		(path "/d81dbdcc-6717-4204-aeca-4e4d7aa8f7e3/b89d633a-3ddf-470d-af9a-7f70353c2896")
 		(sheetname "/ch2/")
 		(sheetfile "../new_fretboard_rev4/new_fretboard_rev4.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "2" "1")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -59202,12 +58509,6 @@
 		(path "/9f872489-18c0-4951-b181-aa02cd021ee4/c0bdeb93-cdbf-4a6a-9d39-ae1d86ecc1f4")
 		(sheetname "/ch3/")
 		(sheetfile "../new_fretboard_rev4/new_fretboard_rev4.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "2" "1")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -59708,12 +59009,6 @@
 		(path "/9f872489-18c0-4951-b181-aa02cd021ee4/4f2bf3c2-f404-4804-ab10-b9a3eb00fdaa")
 		(sheetname "/ch3/")
 		(sheetfile "../new_fretboard_rev4/new_fretboard_rev4.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2" "3" "4" "5" "6" "7" "14" "13" "12" "11" "10" "9" "8")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -60499,12 +59794,6 @@
 		(path "/b216f243-d852-4549-86f1-6812c8642313/f4dad0ea-cffe-4221-818c-2da3a832af92")
 		(sheetname "/ch1/")
 		(sheetfile "../new_fretboard_rev4/new_fretboard_rev4.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "2" "1")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -60665,12 +59954,6 @@
 		(path "/1484d57a-b80e-41c1-abf2-639f7247bf3c")
 		(sheetname "/")
 		(sheetfile "new_fretboard_rev6.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins)
-			)
-		)
 		(attr exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_circle
@@ -61227,12 +60510,6 @@
 		(path "/5c82e5ae-0637-4409-b9e0-a359e6955a8d/f65a7fcb-997b-4e85-850b-261c890b29da")
 		(sheetname "/ch5/")
 		(sheetfile "../new_fretboard_rev4/new_fretboard_rev4.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "2" "1")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -61487,12 +60764,6 @@
 		(path "/d81dbdcc-6717-4204-aeca-4e4d7aa8f7e3/74a44bc3-daff-4a81-9dc9-08a5aa15f258")
 		(sheetname "/ch2/")
 		(sheetfile "../new_fretboard_rev4/new_fretboard_rev4.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "2" "1")
-			)
-		)
 		(solder_mask_margin 0)
 		(solder_paste_margin 0)
 		(solder_paste_margin_ratio -0)
@@ -61525,7 +60796,7 @@
 		(pad "1" smd roundrect
 			(at 0.15 0 270)
 			(size 0.25 0.127)
-			(layers "F.Cu" "F.Mask" "F.Paste")
+			(layers "F.Cu")
 			(roundrect_rratio 0.15)
 			(net "/ch2/OSC_CW_A")
 			(pinfunction "1_1")
@@ -61535,7 +60806,7 @@
 		(pad "2" smd roundrect
 			(at -0.21 0 270)
 			(size 0.25 0.127)
-			(layers "F.Cu" "F.Mask" "F.Paste")
+			(layers "F.Cu")
 			(roundrect_rratio 0.15)
 			(net "/ch2/OSC_RTN_A")
 			(pinfunction "2_2")
@@ -62056,12 +61327,6 @@
 		(path "/b216f243-d852-4549-86f1-6812c8642313/412d275f-bf55-41f3-a8e8-ed9fe10d0f1a")
 		(sheetname "/ch1/")
 		(sheetfile "../new_fretboard_rev4/new_fretboard_rev4.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -62782,12 +62047,6 @@
 		(path "/8839fb32-55c9-4c8f-aeb7-879001525133/79ee3fc3-2555-4d26-85ec-55496955d3a4")
 		(sheetname "/ch4/")
 		(sheetfile "../new_fretboard_rev4/new_fretboard_rev4.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "2" "1")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -62997,12 +62256,6 @@
 		(path "/5c82e5ae-0637-4409-b9e0-a359e6955a8d/460db022-97e6-4364-ad78-6bda9653e637")
 		(sheetname "/ch5/")
 		(sheetfile "../new_fretboard_rev4/new_fretboard_rev4.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2" "3" "4" "5")
-			)
-		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -63067,7 +62320,7 @@
 		)
 		(fp_poly
 			(pts
-				(xy 1.77 11.93) (xy -1.77 11.93) (xy -1.77 -1.77) (xy 1.77 -1.77)
+				(xy -1.77 -1.77) (xy 1.77 -1.77) (xy 1.77 11.93) (xy -1.77 11.93)
 			)
 			(stroke
 				(width 0.05)
@@ -63272,12 +62525,6 @@
 		(path "/f338aa38-8093-44be-ad05-eb6783231f0b")
 		(sheetname "/")
 		(sheetfile "new_fretboard_rev6.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -63514,12 +62761,6 @@
 		(path "/3b38a043-33d0-4b89-8649-e67c6af1e9a8")
 		(sheetname "/")
 		(sheetfile "new_fretboard_rev6.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins)
-			)
-		)
 		(attr exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_circle
@@ -64141,12 +63382,6 @@
 		(path "/8839fb32-55c9-4c8f-aeb7-879001525133/b89d633a-3ddf-470d-af9a-7f70353c2896")
 		(sheetname "/ch4/")
 		(sheetfile "../new_fretboard_rev4/new_fretboard_rev4.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "2" "1")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -64817,12 +64052,6 @@
 		(path "/5c82e5ae-0637-4409-b9e0-a359e6955a8d/b89d633a-3ddf-470d-af9a-7f70353c2896")
 		(sheetname "/ch5/")
 		(sheetfile "../new_fretboard_rev4/new_fretboard_rev4.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "2" "1")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -65389,12 +64618,6 @@
 		(path "/8839fb32-55c9-4c8f-aeb7-879001525133/f4dad0ea-cffe-4221-818c-2da3a832af92")
 		(sheetname "/ch4/")
 		(sheetfile "../new_fretboard_rev4/new_fretboard_rev4.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "2" "1")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -66000,12 +65223,6 @@
 		(path "/8839fb32-55c9-4c8f-aeb7-879001525133/a990ca55-e803-48f4-aaaf-6680fb8c6c7a")
 		(sheetname "/ch4/")
 		(sheetfile "../new_fretboard_rev4/new_fretboard_rev4.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -66622,12 +65839,6 @@
 		(path "/8839fb32-55c9-4c8f-aeb7-879001525133/412d275f-bf55-41f3-a8e8-ed9fe10d0f1a")
 		(sheetname "/ch4/")
 		(sheetfile "../new_fretboard_rev4/new_fretboard_rev4.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -66799,12 +66010,6 @@
 		(path "/28c498f5-3775-4d29-b1ae-78961eed2ef3")
 		(sheetname "/")
 		(sheetfile "new_fretboard_rev6.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins)
-			)
-		)
 		(attr exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_circle
@@ -67361,12 +66566,6 @@
 		(path "/d81dbdcc-6717-4204-aeca-4e4d7aa8f7e3/ad5de48d-7943-427b-86c8-f0cbcace0b1d")
 		(sheetname "/ch2/")
 		(sheetfile "../new_fretboard_rev4/new_fretboard_rev4.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -67983,12 +67182,6 @@
 		(path "/9f872489-18c0-4951-b181-aa02cd021ee4/a990ca55-e803-48f4-aaaf-6680fb8c6c7a")
 		(sheetname "/ch3/")
 		(sheetfile "../new_fretboard_rev4/new_fretboard_rev4.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -68243,17 +67436,11 @@
 		(path "/b216f243-d852-4549-86f1-6812c8642313/905728c5-cef6-4359-82cf-5135b4504de3")
 		(sheetname "/ch1/")
 		(sheetfile "../new_fretboard_rev4/new_fretboard_rev4.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(solder_mask_margin 0)
 		(solder_paste_margin 0)
 		(solder_paste_margin_ratio -0)
 		(clearance 0)
-		(attr smd)
+		(attr smd allow_missing_courtyard)
 		(net_tie_pad_groups "1, 2")
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -68281,7 +67468,7 @@
 		(pad "1" smd roundrect
 			(at 0.15 0 359.33)
 			(size 0.25 0.127)
-			(layers "F.Cu" "F.Mask" "F.Paste")
+			(layers "F.Cu")
 			(roundrect_rratio 0.15)
 			(net "/ch1/COS_A")
 			(pinfunction "1_1")
@@ -68291,7 +67478,7 @@
 		(pad "2" smd roundrect
 			(at -0.21 0 359.33)
 			(size 0.25 0.127)
-			(layers "F.Cu" "F.Mask" "F.Paste")
+			(layers "F.Cu")
 			(roundrect_rratio 0.15)
 			(net "GND1")
 			(pinfunction "2_2")
@@ -68786,12 +67973,6 @@
 		(path "/d81dbdcc-6717-4204-aeca-4e4d7aa8f7e3/006e32cd-d94c-458c-adfc-c67f959ab9c6")
 		(sheetname "/ch2/")
 		(sheetfile "../new_fretboard_rev4/new_fretboard_rev4.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "2" "1")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -68951,12 +68132,6 @@
 		(path "/c3125bc6-a9be-4fa3-865d-db2fa8b47d40")
 		(sheetname "/")
 		(sheetfile "new_fretboard_rev6.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -69276,17 +68451,11 @@
 		(path "/b216f243-d852-4549-86f1-6812c8642313/74a44bc3-daff-4a81-9dc9-08a5aa15f258")
 		(sheetname "/ch1/")
 		(sheetfile "../new_fretboard_rev4/new_fretboard_rev4.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "2" "1")
-			)
-		)
 		(solder_mask_margin 0)
 		(solder_paste_margin 0)
 		(solder_paste_margin_ratio -0)
 		(clearance 0)
-		(attr smd)
+		(attr smd allow_missing_courtyard)
 		(net_tie_pad_groups "1, 2")
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -69314,7 +68483,7 @@
 		(pad "1" smd roundrect
 			(at 0.15 0 269.33)
 			(size 0.25 0.127)
-			(layers "F.Cu" "F.Mask" "F.Paste")
+			(layers "F.Cu")
 			(roundrect_rratio 0.15)
 			(net "/ch1/OSC_CW_A")
 			(pinfunction "1_1")
@@ -69324,7 +68493,7 @@
 		(pad "2" smd roundrect
 			(at -0.21 0 269.33)
 			(size 0.25 0.127)
-			(layers "F.Cu" "F.Mask" "F.Paste")
+			(layers "F.Cu")
 			(roundrect_rratio 0.15)
 			(net "/ch1/OSC_RTN_A")
 			(pinfunction "2_2")
@@ -69399,12 +68568,6 @@
 		(path "/89750a2e-34b5-4b30-8ea2-abfeca5458af")
 		(sheetname "/")
 		(sheetfile "new_fretboard_rev6.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -69641,12 +68804,6 @@
 		(path "/41950232-f377-47cd-bf08-adcf3406bcaa")
 		(sheetname "/")
 		(sheetfile "new_fretboard_rev6.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins)
-			)
-		)
 		(attr exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_circle
@@ -69758,12 +68915,6 @@
 		(path "/e622299a-73c6-4ced-a920-05527b1909fc")
 		(sheetname "/")
 		(sheetfile "new_fretboard_rev6.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins)
-			)
-		)
 		(attr exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_circle
@@ -69874,12 +69025,6 @@
 		(path "/0b689a29-2d7e-4e21-a4dc-8e3a62fe750d")
 		(sheetname "/")
 		(sheetfile "new_fretboard_rev6.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -70115,12 +69260,6 @@
 		(path "/aaa20e57-10ab-454c-b262-94a937054fa9")
 		(sheetname "/")
 		(sheetfile "new_fretboard_rev6.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -70763,12 +69902,6 @@
 		(path "/9f872489-18c0-4951-b181-aa02cd021ee4/f4dad0ea-cffe-4221-818c-2da3a832af92")
 		(sheetname "/ch3/")
 		(sheetfile "../new_fretboard_rev4/new_fretboard_rev4.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "2" "1")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -71348,12 +70481,6 @@
 		(path "/5c82e5ae-0637-4409-b9e0-a359e6955a8d/006e32cd-d94c-458c-adfc-c67f959ab9c6")
 		(sheetname "/ch5/")
 		(sheetfile "../new_fretboard_rev4/new_fretboard_rev4.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "2" "1")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -71597,12 +70724,6 @@
 		(path "/9f872489-18c0-4951-b181-aa02cd021ee4/7eb16d58-6e9c-49aa-8794-c6a183a93e81")
 		(sheetname "/ch3/")
 		(sheetfile "../new_fretboard_rev4/new_fretboard_rev4.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(solder_mask_margin 0)
 		(solder_paste_margin 0)
 		(solder_paste_margin_ratio -0)
@@ -71635,7 +70756,7 @@
 		(pad "1" smd roundrect
 			(at 0.15 0 0.34)
 			(size 0.25 0.127)
-			(layers "F.Cu" "F.Mask" "F.Paste")
+			(layers "F.Cu")
 			(roundrect_rratio 0.15)
 			(net "/ch3/SIN_A")
 			(pinfunction "1_1")
@@ -71645,7 +70766,7 @@
 		(pad "2" smd roundrect
 			(at -0.21 0 0.34)
 			(size 0.25 0.127)
-			(layers "F.Cu" "F.Mask" "F.Paste")
+			(layers "F.Cu")
 			(roundrect_rratio 0.15)
 			(net "GND1")
 			(pinfunction "2_2")
@@ -72179,12 +71300,6 @@
 		(path "/9f872489-18c0-4951-b181-aa02cd021ee4/2c7f486a-28c1-4ebb-a0c1-a585328b1b5f")
 		(sheetname "/ch3/")
 		(sheetfile "../new_fretboard_rev4/new_fretboard_rev4.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -72866,12 +71981,6 @@
 		(path "/d81dbdcc-6717-4204-aeca-4e4d7aa8f7e3/bd6fedac-37be-42b1-b49f-7f18746750ea")
 		(sheetname "/ch2/")
 		(sheetfile "../new_fretboard_rev4/new_fretboard_rev4.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "2" "1")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -73032,12 +72141,6 @@
 		(path "/9bf793fe-2878-4691-b5bb-c9cce1d5f54b")
 		(sheetname "/")
 		(sheetfile "new_fretboard_rev6.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins)
-			)
-		)
 		(attr exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_circle
@@ -73555,12 +72658,6 @@
 		(path "/9f872489-18c0-4951-b181-aa02cd021ee4/2f4b6bcf-842b-45c3-8d3c-c407bb3dbfe1")
 		(sheetname "/ch3/")
 		(sheetfile "../new_fretboard_rev4/new_fretboard_rev4.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "2" "1")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -74270,12 +73367,6 @@
 		(path "/5c82e5ae-0637-4409-b9e0-a359e6955a8d/79ee3fc3-2555-4d26-85ec-55496955d3a4")
 		(sheetname "/ch5/")
 		(sheetfile "../new_fretboard_rev4/new_fretboard_rev4.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "2" "1")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -74541,12 +73632,6 @@
 		(path "/9f872489-18c0-4951-b181-aa02cd021ee4/ce2f738b-4abb-40b0-9b94-16e3777d95b7")
 		(sheetname "/ch3/")
 		(sheetfile "../new_fretboard_rev4/new_fretboard_rev4.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(solder_mask_margin 0)
 		(solder_paste_margin 0)
 		(solder_paste_margin_ratio -0)
@@ -74580,7 +73665,7 @@
 		(pad "1" smd roundrect
 			(at 0.15 0 0.34)
 			(size 0.25 0.127)
-			(layers "B.Cu" "B.Mask" "B.Paste")
+			(layers "B.Cu")
 			(roundrect_rratio 0.15)
 			(net "/ch3/COS_B")
 			(pinfunction "1_1")
@@ -74590,7 +73675,7 @@
 		(pad "2" smd roundrect
 			(at -0.21 0 0.34)
 			(size 0.25 0.127)
-			(layers "B.Cu" "B.Mask" "B.Paste")
+			(layers "B.Cu")
 			(roundrect_rratio 0.15)
 			(net "GND1")
 			(pinfunction "2_2")
@@ -75037,12 +74122,6 @@
 		(path "/5c82e5ae-0637-4409-b9e0-a359e6955a8d/2f46a983-d66d-49c1-b981-56f8db04c280")
 		(sheetname "/ch5/")
 		(sheetfile "../new_fretboard_rev4/new_fretboard_rev4.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2" "3" "4" "5" "6" "7" "14" "13" "12" "11" "10" "9" "8")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -75517,12 +74596,6 @@
 		(path "/8839fb32-55c9-4c8f-aeb7-879001525133/877b1b55-58c9-48f4-b280-e5987c4bb95f")
 		(sheetname "/ch4/")
 		(sheetfile "../new_fretboard_rev4/new_fretboard_rev4.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(solder_mask_margin 0)
 		(solder_paste_margin 0)
 		(solder_paste_margin_ratio -0)
@@ -75556,7 +74629,7 @@
 		(pad "1" smd roundrect
 			(at 0.15 0 0.68)
 			(size 0.25 0.127)
-			(layers "B.Cu" "B.Mask" "B.Paste")
+			(layers "B.Cu")
 			(roundrect_rratio 0.15)
 			(net "/ch4/SIN_B")
 			(pinfunction "1_1")
@@ -75566,7 +74639,7 @@
 		(pad "2" smd roundrect
 			(at -0.21 0 0.68)
 			(size 0.25 0.127)
-			(layers "B.Cu" "B.Mask" "B.Paste")
+			(layers "B.Cu")
 			(roundrect_rratio 0.15)
 			(net "GND1")
 			(pinfunction "2_2")
@@ -76196,12 +75269,6 @@
 		(path "/8839fb32-55c9-4c8f-aeb7-879001525133/e82bf911-585f-433a-aa13-ff2c7a844977")
 		(sheetname "/ch4/")
 		(sheetfile "../new_fretboard_rev4/new_fretboard_rev4.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "2" "1")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -76733,12 +75800,6 @@
 		(path "/d81dbdcc-6717-4204-aeca-4e4d7aa8f7e3/2f46a983-d66d-49c1-b981-56f8db04c280")
 		(sheetname "/ch2/")
 		(sheetfile "../new_fretboard_rev4/new_fretboard_rev4.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2" "3" "4" "5" "6" "7" "14" "13" "12" "11" "10" "9" "8")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -77561,12 +76622,6 @@
 		(path "/5c82e5ae-0637-4409-b9e0-a359e6955a8d/959d989f-ff30-4930-8666-46106da7b85a")
 		(sheetname "/ch5/")
 		(sheetfile "../new_fretboard_rev4/new_fretboard_rev4.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "2" "1")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -78211,12 +77266,6 @@
 		(path "/b216f243-d852-4549-86f1-6812c8642313/f2c5a003-cf1e-4edc-8d17-bf7decc02ca8")
 		(sheetname "/ch1/")
 		(sheetfile "../new_fretboard_rev4/new_fretboard_rev4.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "2" "1")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -78482,12 +77531,6 @@
 		(path "/d81dbdcc-6717-4204-aeca-4e4d7aa8f7e3/877b1b55-58c9-48f4-b280-e5987c4bb95f")
 		(sheetname "/ch2/")
 		(sheetfile "../new_fretboard_rev4/new_fretboard_rev4.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(solder_mask_margin 0)
 		(solder_paste_margin 0)
 		(solder_paste_margin_ratio -0)
@@ -78521,7 +77564,7 @@
 		(pad "1" smd roundrect
 			(at 0.15 0)
 			(size 0.25 0.127)
-			(layers "B.Cu" "B.Mask" "B.Paste")
+			(layers "B.Cu")
 			(roundrect_rratio 0.15)
 			(net "/ch2/SIN_B")
 			(pinfunction "1_1")
@@ -78531,7 +77574,7 @@
 		(pad "2" smd roundrect
 			(at -0.21 0)
 			(size 0.25 0.127)
-			(layers "B.Cu" "B.Mask" "B.Paste")
+			(layers "B.Cu")
 			(roundrect_rratio 0.15)
 			(net "GND1")
 			(pinfunction "2_2")
@@ -78701,12 +77744,6 @@
 		(path "/d81dbdcc-6717-4204-aeca-4e4d7aa8f7e3/ce2f738b-4abb-40b0-9b94-16e3777d95b7")
 		(sheetname "/ch2/")
 		(sheetfile "../new_fretboard_rev4/new_fretboard_rev4.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(solder_mask_margin 0)
 		(solder_paste_margin 0)
 		(solder_paste_margin_ratio -0)
@@ -78740,7 +77777,7 @@
 		(pad "1" smd roundrect
 			(at 0.15 0)
 			(size 0.25 0.127)
-			(layers "B.Cu" "B.Mask" "B.Paste")
+			(layers "B.Cu")
 			(roundrect_rratio 0.15)
 			(net "/ch2/COS_B")
 			(pinfunction "1_1")
@@ -78750,7 +77787,7 @@
 		(pad "2" smd roundrect
 			(at -0.21 0)
 			(size 0.25 0.127)
-			(layers "B.Cu" "B.Mask" "B.Paste")
+			(layers "B.Cu")
 			(roundrect_rratio 0.15)
 			(net "GND1")
 			(pinfunction "2_2")
@@ -78920,12 +77957,6 @@
 		(path "/d81dbdcc-6717-4204-aeca-4e4d7aa8f7e3/2243eecb-e1fc-4bee-8d39-03acb308eba2")
 		(sheetname "/ch2/")
 		(sheetfile "../new_fretboard_rev4/new_fretboard_rev4.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "2" "1")
-			)
-		)
 		(solder_mask_margin 0)
 		(solder_paste_margin 0)
 		(solder_paste_margin_ratio -0)
@@ -78959,7 +77990,7 @@
 		(pad "1" smd roundrect
 			(at 0.15 0 180)
 			(size 0.25 0.127)
-			(layers "B.Cu" "B.Mask" "B.Paste")
+			(layers "B.Cu")
 			(roundrect_rratio 0.15)
 			(net "/ch2/OSC_CCW_B")
 			(pinfunction "1_1")
@@ -78969,7 +78000,7 @@
 		(pad "2" smd roundrect
 			(at -0.21 0 180)
 			(size 0.25 0.127)
-			(layers "B.Cu" "B.Mask" "B.Paste")
+			(layers "B.Cu")
 			(roundrect_rratio 0.15)
 			(net "/ch2/OSC_RTN_B")
 			(pinfunction "2_2")
@@ -79599,12 +78630,6 @@
 		(path "/b216f243-d852-4549-86f1-6812c8642313/69c6c651-0420-4f64-95b6-68beaf3387ee")
 		(sheetname "/ch1/")
 		(sheetfile "../new_fretboard_rev4/new_fretboard_rev4.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "2" "1")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -80319,12 +79344,6 @@
 		(path "/b216f243-d852-4549-86f1-6812c8642313/e82bf911-585f-433a-aa13-ff2c7a844977")
 		(sheetname "/ch1/")
 		(sheetfile "../new_fretboard_rev4/new_fretboard_rev4.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "2" "1")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -81039,12 +80058,6 @@
 		(path "/b216f243-d852-4549-86f1-6812c8642313/0e3f4f7f-4bc5-46f1-9976-7f78359b3539")
 		(sheetname "/ch1/")
 		(sheetfile "../new_fretboard_rev4/new_fretboard_rev4.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "2" "1")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -81299,12 +80312,6 @@
 		(path "/5c82e5ae-0637-4409-b9e0-a359e6955a8d/877b1b55-58c9-48f4-b280-e5987c4bb95f")
 		(sheetname "/ch5/")
 		(sheetfile "../new_fretboard_rev4/new_fretboard_rev4.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(solder_mask_margin 0)
 		(solder_paste_margin 0)
 		(solder_paste_margin_ratio -0)
@@ -81313,7 +80320,7 @@
 		(net_tie_pad_groups "1, 2")
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
-			(start -0.210002 0)
+			(start -0.21 0)
 			(end 0.15 0)
 			(stroke
 				(width 0.127)
@@ -81338,7 +80345,7 @@
 		(pad "1" smd roundrect
 			(at 0.15 0 1.01)
 			(size 0.25 0.127)
-			(layers "B.Cu" "B.Mask" "B.Paste")
+			(layers "B.Cu")
 			(roundrect_rratio 0.15)
 			(net "/ch5/SIN_B")
 			(pinfunction "1_1")
@@ -81346,9 +80353,9 @@
 			(uuid "ccbef81a-3708-4680-bf3c-dba4fa296899")
 		)
 		(pad "2" smd roundrect
-			(at -0.210002 0 1.01)
+			(at -0.21 0 1.01)
 			(size 0.25 0.127)
-			(layers "B.Cu" "B.Mask" "B.Paste")
+			(layers "B.Cu")
 			(roundrect_rratio 0.15)
 			(net "GND1")
 			(pinfunction "2_2")
@@ -81908,12 +80915,6 @@
 		(path "/5c82e5ae-0637-4409-b9e0-a359e6955a8d/caabeec6-8508-4274-8944-56a0851a788b")
 		(sheetname "/ch5/")
 		(sheetfile "../new_fretboard_rev4/new_fretboard_rev4.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -82569,12 +81570,6 @@
 		(path "/8839fb32-55c9-4c8f-aeb7-879001525133/2331d4bd-138a-4a00-a167-fe124ea8cbc8")
 		(sheetname "/ch4/")
 		(sheetfile "../new_fretboard_rev4/new_fretboard_rev4.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -83300,12 +82295,6 @@
 		(path "/8839fb32-55c9-4c8f-aeb7-879001525133/0e3f4f7f-4bc5-46f1-9976-7f78359b3539")
 		(sheetname "/ch4/")
 		(sheetfile "../new_fretboard_rev4/new_fretboard_rev4.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "2" "1")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -83922,12 +82911,6 @@
 		(path "/9f872489-18c0-4951-b181-aa02cd021ee4/ab8e17f6-5113-487e-ba33-8e11cc998dbc")
 		(sheetname "/ch3/")
 		(sheetfile "../new_fretboard_rev4/new_fretboard_rev4.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "2" "1")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -84642,12 +83625,6 @@
 		(path "/b216f243-d852-4549-86f1-6812c8642313/0def61fd-4980-4c32-a0d3-b617bc4d69df")
 		(sheetname "/ch1/")
 		(sheetfile "../new_fretboard_rev4/new_fretboard_rev4.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "2" "1")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -85404,12 +84381,6 @@
 		(path "/5c82e5ae-0637-4409-b9e0-a359e6955a8d/696ceb97-c2dc-46a7-a247-660c480cd264")
 		(sheetname "/ch5/")
 		(sheetfile "../new_fretboard_rev4/new_fretboard_rev4.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "2" "1")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -85675,17 +84646,11 @@
 		(path "/b216f243-d852-4549-86f1-6812c8642313/877b1b55-58c9-48f4-b280-e5987c4bb95f")
 		(sheetname "/ch1/")
 		(sheetfile "../new_fretboard_rev4/new_fretboard_rev4.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(solder_mask_margin 0)
 		(solder_paste_margin 0)
 		(solder_paste_margin_ratio -0)
 		(clearance 0)
-		(attr smd)
+		(attr smd allow_missing_courtyard)
 		(net_tie_pad_groups "1, 2")
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -85714,7 +84679,7 @@
 		(pad "1" smd roundrect
 			(at 0.15 0 359.33)
 			(size 0.25 0.127)
-			(layers "B.Cu" "B.Mask" "B.Paste")
+			(layers "B.Cu")
 			(roundrect_rratio 0.15)
 			(net "/ch1/SIN_B")
 			(pinfunction "1_1")
@@ -85724,7 +84689,7 @@
 		(pad "2" smd roundrect
 			(at -0.21 0 359.33)
 			(size 0.25 0.127)
-			(layers "B.Cu" "B.Mask" "B.Paste")
+			(layers "B.Cu")
 			(roundrect_rratio 0.15)
 			(net "GND1")
 			(pinfunction "2_2")
@@ -86396,12 +85361,6 @@
 		(path "/8839fb32-55c9-4c8f-aeb7-879001525133/696ceb97-c2dc-46a7-a247-660c480cd264")
 		(sheetname "/ch4/")
 		(sheetfile "../new_fretboard_rev4/new_fretboard_rev4.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "2" "1")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -87169,12 +86128,6 @@
 		(path "/b216f243-d852-4549-86f1-6812c8642313/696ceb97-c2dc-46a7-a247-660c480cd264")
 		(sheetname "/ch1/")
 		(sheetfile "../new_fretboard_rev4/new_fretboard_rev4.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "2" "1")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -87900,12 +86853,6 @@
 		(path "/8839fb32-55c9-4c8f-aeb7-879001525133/c1ce8da2-64e5-4dce-a786-6de1fe0e34f6")
 		(sheetname "/ch4/")
 		(sheetfile "../new_fretboard_rev4/new_fretboard_rev4.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "2" "1")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -88620,12 +87567,6 @@
 		(path "/8839fb32-55c9-4c8f-aeb7-879001525133/69c6c651-0420-4f64-95b6-68beaf3387ee")
 		(sheetname "/ch4/")
 		(sheetfile "../new_fretboard_rev4/new_fretboard_rev4.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "2" "1")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -89340,12 +88281,6 @@
 		(path "/5c82e5ae-0637-4409-b9e0-a359e6955a8d/0e3f4f7f-4bc5-46f1-9976-7f78359b3539")
 		(sheetname "/ch5/")
 		(sheetfile "../new_fretboard_rev4/new_fretboard_rev4.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "2" "1")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -89990,12 +88925,6 @@
 		(path "/d81dbdcc-6717-4204-aeca-4e4d7aa8f7e3/f2c5a003-cf1e-4edc-8d17-bf7decc02ca8")
 		(sheetname "/ch2/")
 		(sheetfile "../new_fretboard_rev4/new_fretboard_rev4.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "2" "1")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -90261,17 +89190,11 @@
 		(path "/b216f243-d852-4549-86f1-6812c8642313/ce2f738b-4abb-40b0-9b94-16e3777d95b7")
 		(sheetname "/ch1/")
 		(sheetfile "../new_fretboard_rev4/new_fretboard_rev4.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(solder_mask_margin 0)
 		(solder_paste_margin 0)
 		(solder_paste_margin_ratio -0)
 		(clearance 0)
-		(attr smd)
+		(attr smd allow_missing_courtyard)
 		(net_tie_pad_groups "1, 2")
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -90300,7 +89223,7 @@
 		(pad "1" smd roundrect
 			(at 0.15 0 359.33)
 			(size 0.25 0.127)
-			(layers "B.Cu" "B.Mask" "B.Paste")
+			(layers "B.Cu")
 			(roundrect_rratio 0.15)
 			(net "/ch1/COS_B")
 			(pinfunction "1_1")
@@ -90310,7 +89233,7 @@
 		(pad "2" smd roundrect
 			(at -0.21 0 359.33)
 			(size 0.25 0.127)
-			(layers "B.Cu" "B.Mask" "B.Paste")
+			(layers "B.Cu")
 			(roundrect_rratio 0.15)
 			(net "GND1")
 			(pinfunction "2_2")
@@ -90870,12 +89793,6 @@
 		(path "/d81dbdcc-6717-4204-aeca-4e4d7aa8f7e3/2331d4bd-138a-4a00-a167-fe124ea8cbc8")
 		(sheetname "/ch2/")
 		(sheetfile "../new_fretboard_rev4/new_fretboard_rev4.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -91559,12 +90476,6 @@
 		(path "/9f872489-18c0-4951-b181-aa02cd021ee4/2a77994d-6b89-460d-a1d3-59089f401e0e")
 		(sheetname "/ch3/")
 		(sheetfile "../new_fretboard_rev4/new_fretboard_rev4.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "2" "1")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -92279,12 +91190,6 @@
 		(path "/d81dbdcc-6717-4204-aeca-4e4d7aa8f7e3/0def61fd-4980-4c32-a0d3-b617bc4d69df")
 		(sheetname "/ch2/")
 		(sheetfile "../new_fretboard_rev4/new_fretboard_rev4.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "2" "1")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -92929,12 +91834,6 @@
 		(path "/5c82e5ae-0637-4409-b9e0-a359e6955a8d/2331d4bd-138a-4a00-a167-fe124ea8cbc8")
 		(sheetname "/ch5/")
 		(sheetfile "../new_fretboard_rev4/new_fretboard_rev4.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -93660,12 +92559,6 @@
 		(path "/5c82e5ae-0637-4409-b9e0-a359e6955a8d/e82bf911-585f-433a-aa13-ff2c7a844977")
 		(sheetname "/ch5/")
 		(sheetfile "../new_fretboard_rev4/new_fretboard_rev4.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "2" "1")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -94380,12 +93273,6 @@
 		(path "/5c82e5ae-0637-4409-b9e0-a359e6955a8d/0def61fd-4980-4c32-a0d3-b617bc4d69df")
 		(sheetname "/ch5/")
 		(sheetfile "../new_fretboard_rev4/new_fretboard_rev4.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "2" "1")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -94640,12 +93527,6 @@
 		(path "/9f872489-18c0-4951-b181-aa02cd021ee4/2243eecb-e1fc-4bee-8d39-03acb308eba2")
 		(sheetname "/ch3/")
 		(sheetfile "../new_fretboard_rev4/new_fretboard_rev4.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "2" "1")
-			)
-		)
 		(solder_mask_margin 0)
 		(solder_paste_margin 0)
 		(solder_paste_margin_ratio -0)
@@ -94679,7 +93560,7 @@
 		(pad "1" smd roundrect
 			(at 0.15 0 180)
 			(size 0.25 0.127)
-			(layers "B.Cu" "B.Mask" "B.Paste")
+			(layers "B.Cu")
 			(roundrect_rratio 0.15)
 			(net "/ch3/OSC_CCW_B")
 			(pinfunction "1_1")
@@ -94689,7 +93570,7 @@
 		(pad "2" smd roundrect
 			(at -0.21 0 180)
 			(size 0.25 0.127)
-			(layers "B.Cu" "B.Mask" "B.Paste")
+			(layers "B.Cu")
 			(roundrect_rratio 0.15)
 			(net "/ch3/OSC_RTN_B")
 			(pinfunction "2_2")
@@ -95361,12 +94242,6 @@
 		(path "/d81dbdcc-6717-4204-aeca-4e4d7aa8f7e3/696ceb97-c2dc-46a7-a247-660c480cd264")
 		(sheetname "/ch2/")
 		(sheetfile "../new_fretboard_rev4/new_fretboard_rev4.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "2" "1")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -95632,12 +94507,6 @@
 		(path "/9f872489-18c0-4951-b181-aa02cd021ee4/3adb0e07-ef8b-4f5a-9190-9bcf3ad0b938")
 		(sheetname "/ch3/")
 		(sheetfile "../new_fretboard_rev4/new_fretboard_rev4.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "2" "1")
-			)
-		)
 		(solder_mask_margin 0)
 		(solder_paste_margin 0)
 		(solder_paste_margin_ratio -0)
@@ -95671,7 +94540,7 @@
 		(pad "1" smd roundrect
 			(at 0.15 0)
 			(size 0.25 0.127)
-			(layers "B.Cu" "B.Mask" "B.Paste")
+			(layers "B.Cu")
 			(roundrect_rratio 0.15)
 			(net "/ch3/OSC_CW_B")
 			(pinfunction "1_1")
@@ -95681,7 +94550,7 @@
 		(pad "2" smd roundrect
 			(at -0.21 0)
 			(size 0.25 0.127)
-			(layers "B.Cu" "B.Mask" "B.Paste")
+			(layers "B.Cu")
 			(roundrect_rratio 0.15)
 			(net "/ch3/OSC_RTN_B")
 			(pinfunction "2_2")
@@ -96213,12 +95082,6 @@
 		(path "/d81dbdcc-6717-4204-aeca-4e4d7aa8f7e3/05dc8dd5-0f5d-4d8f-aadc-3657f4bbcf7b")
 		(sheetname "/ch2/")
 		(sheetfile "../new_fretboard_rev4/new_fretboard_rev4.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "2" "1")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -96877,12 +95740,6 @@
 		(path "/9f872489-18c0-4951-b181-aa02cd021ee4/ccef1b1f-61e9-4110-af12-accc10c6c5eb")
 		(sheetname "/ch3/")
 		(sheetfile "../new_fretboard_rev4/new_fretboard_rev4.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -97538,12 +96395,6 @@
 		(path "/9f872489-18c0-4951-b181-aa02cd021ee4/caabeec6-8508-4274-8944-56a0851a788b")
 		(sheetname "/ch3/")
 		(sheetfile "../new_fretboard_rev4/new_fretboard_rev4.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -98157,12 +97008,6 @@
 		(path "/8839fb32-55c9-4c8f-aeb7-879001525133/959d989f-ff30-4930-8666-46106da7b85a")
 		(sheetname "/ch4/")
 		(sheetfile "../new_fretboard_rev4/new_fretboard_rev4.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "2" "1")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -98877,12 +97722,6 @@
 		(path "/9f872489-18c0-4951-b181-aa02cd021ee4/0e3f4f7f-4bc5-46f1-9976-7f78359b3539")
 		(sheetname "/ch3/")
 		(sheetfile "../new_fretboard_rev4/new_fretboard_rev4.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "2" "1")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -99499,12 +98338,6 @@
 		(path "/b216f243-d852-4549-86f1-6812c8642313/05dc8dd5-0f5d-4d8f-aadc-3657f4bbcf7b")
 		(sheetname "/ch1/")
 		(sheetfile "../new_fretboard_rev4/new_fretboard_rev4.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "2" "1")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -100121,12 +98954,6 @@
 		(path "/9f872489-18c0-4951-b181-aa02cd021ee4/05dc8dd5-0f5d-4d8f-aadc-3657f4bbcf7b")
 		(sheetname "/ch3/")
 		(sheetfile "../new_fretboard_rev4/new_fretboard_rev4.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "2" "1")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -100799,12 +99626,6 @@
 		(path "/b216f243-d852-4549-86f1-6812c8642313/2a77994d-6b89-460d-a1d3-59089f401e0e")
 		(sheetname "/ch1/")
 		(sheetfile "../new_fretboard_rev4/new_fretboard_rev4.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "2" "1")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -101561,12 +100382,6 @@
 		(path "/9f872489-18c0-4951-b181-aa02cd021ee4/696ceb97-c2dc-46a7-a247-660c480cd264")
 		(sheetname "/ch3/")
 		(sheetfile "../new_fretboard_rev4/new_fretboard_rev4.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "2" "1")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -102250,12 +101065,6 @@
 		(path "/d81dbdcc-6717-4204-aeca-4e4d7aa8f7e3/3e641ded-5c67-4196-913a-d86bf0fc540c")
 		(sheetname "/ch2/")
 		(sheetfile "../new_fretboard_rev4/new_fretboard_rev4.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "2" "1")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -102858,12 +101667,6 @@
 		(path "/8839fb32-55c9-4c8f-aeb7-879001525133/0e469857-d39e-4c33-927a-15f1cd508327")
 		(sheetname "/ch4/")
 		(sheetfile "../new_fretboard_rev4/new_fretboard_rev4.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "2" "1")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -103536,12 +102339,6 @@
 		(path "/8839fb32-55c9-4c8f-aeb7-879001525133/3e641ded-5c67-4196-913a-d86bf0fc540c")
 		(sheetname "/ch4/")
 		(sheetfile "../new_fretboard_rev4/new_fretboard_rev4.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "2" "1")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -104200,12 +102997,6 @@
 		(path "/8839fb32-55c9-4c8f-aeb7-879001525133/ccef1b1f-61e9-4110-af12-accc10c6c5eb")
 		(sheetname "/ch4/")
 		(sheetfile "../new_fretboard_rev4/new_fretboard_rev4.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -104833,12 +103624,6 @@
 		(path "/8839fb32-55c9-4c8f-aeb7-879001525133/ab8e17f6-5113-487e-ba33-8e11cc998dbc")
 		(sheetname "/ch4/")
 		(sheetfile "../new_fretboard_rev4/new_fretboard_rev4.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "2" "1")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -105370,12 +104155,6 @@
 		(path "/9f872489-18c0-4951-b181-aa02cd021ee4/2f46a983-d66d-49c1-b981-56f8db04c280")
 		(sheetname "/ch3/")
 		(sheetfile "../new_fretboard_rev4/new_fretboard_rev4.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2" "3" "4" "5" "6" "7" "14" "13" "12" "11" "10" "9" "8")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -106240,12 +105019,6 @@
 		(path "/9f872489-18c0-4951-b181-aa02cd021ee4/d66e6bab-82c0-42c6-94d4-3e9dbe0757d5")
 		(sheetname "/ch3/")
 		(sheetfile "../new_fretboard_rev4/new_fretboard_rev4.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -106929,12 +105702,6 @@
 		(path "/5c82e5ae-0637-4409-b9e0-a359e6955a8d/2a77994d-6b89-460d-a1d3-59089f401e0e")
 		(sheetname "/ch5/")
 		(sheetfile "../new_fretboard_rev4/new_fretboard_rev4.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "2" "1")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -107593,12 +106360,6 @@
 		(path "/5c82e5ae-0637-4409-b9e0-a359e6955a8d/ccef1b1f-61e9-4110-af12-accc10c6c5eb")
 		(sheetname "/ch5/")
 		(sheetfile "../new_fretboard_rev4/new_fretboard_rev4.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -108324,12 +107085,6 @@
 		(path "/d81dbdcc-6717-4204-aeca-4e4d7aa8f7e3/0e3f4f7f-4bc5-46f1-9976-7f78359b3539")
 		(sheetname "/ch2/")
 		(sheetfile "../new_fretboard_rev4/new_fretboard_rev4.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "2" "1")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -108932,12 +107687,6 @@
 		(path "/b216f243-d852-4549-86f1-6812c8642313/0e469857-d39e-4c33-927a-15f1cd508327")
 		(sheetname "/ch1/")
 		(sheetfile "../new_fretboard_rev4/new_fretboard_rev4.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "2" "1")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -109192,12 +107941,6 @@
 		(path "/5c82e5ae-0637-4409-b9e0-a359e6955a8d/2243eecb-e1fc-4bee-8d39-03acb308eba2")
 		(sheetname "/ch5/")
 		(sheetfile "../new_fretboard_rev4/new_fretboard_rev4.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "2" "1")
-			)
-		)
 		(solder_mask_margin 0)
 		(solder_paste_margin 0)
 		(solder_paste_margin_ratio -0)
@@ -109231,7 +107974,7 @@
 		(pad "1" smd roundrect
 			(at 0.15 0 180.67)
 			(size 0.25 0.127)
-			(layers "B.Cu" "B.Mask" "B.Paste")
+			(layers "B.Cu")
 			(roundrect_rratio 0.15)
 			(net "/ch5/OSC_CCW_B")
 			(pinfunction "1_1")
@@ -109241,7 +107984,7 @@
 		(pad "2" smd roundrect
 			(at -0.21 0 180.67)
 			(size 0.25 0.127)
-			(layers "B.Cu" "B.Mask" "B.Paste")
+			(layers "B.Cu")
 			(roundrect_rratio 0.15)
 			(net "/ch5/OSC_RTN_B")
 			(pinfunction "2_2")
@@ -109829,12 +108572,6 @@
 		(path "/9f872489-18c0-4951-b181-aa02cd021ee4/3e641ded-5c67-4196-913a-d86bf0fc540c")
 		(sheetname "/ch3/")
 		(sheetfile "../new_fretboard_rev4/new_fretboard_rev4.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "2" "1")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -110591,12 +109328,6 @@
 		(path "/8839fb32-55c9-4c8f-aeb7-879001525133/b6de68c7-c258-4091-810b-67b4ea242fe3")
 		(sheetname "/ch4/")
 		(sheetfile "../new_fretboard_rev4/new_fretboard_rev4.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "2" "1")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -111252,12 +109983,6 @@
 		(path "/b216f243-d852-4549-86f1-6812c8642313/2331d4bd-138a-4a00-a167-fe124ea8cbc8")
 		(sheetname "/ch1/")
 		(sheetfile "../new_fretboard_rev4/new_fretboard_rev4.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -111941,12 +110666,6 @@
 		(path "/8839fb32-55c9-4c8f-aeb7-879001525133/2a77994d-6b89-460d-a1d3-59089f401e0e")
 		(sheetname "/ch4/")
 		(sheetfile "../new_fretboard_rev4/new_fretboard_rev4.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "2" "1")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -112201,17 +110920,11 @@
 		(path "/b216f243-d852-4549-86f1-6812c8642313/2243eecb-e1fc-4bee-8d39-03acb308eba2")
 		(sheetname "/ch1/")
 		(sheetfile "../new_fretboard_rev4/new_fretboard_rev4.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "2" "1")
-			)
-		)
 		(solder_mask_margin 0)
 		(solder_paste_margin 0)
 		(solder_paste_margin_ratio -0)
 		(clearance 0)
-		(attr smd)
+		(attr smd allow_missing_courtyard)
 		(net_tie_pad_groups "1, 2")
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -112240,7 +110953,7 @@
 		(pad "1" smd roundrect
 			(at 0.15 0 179.33)
 			(size 0.25 0.127)
-			(layers "B.Cu" "B.Mask" "B.Paste")
+			(layers "B.Cu")
 			(roundrect_rratio 0.15)
 			(net "/ch1/OSC_CCW_B")
 			(pinfunction "1_1")
@@ -112250,7 +110963,7 @@
 		(pad "2" smd roundrect
 			(at -0.21 0 179.33)
 			(size 0.25 0.127)
-			(layers "B.Cu" "B.Mask" "B.Paste")
+			(layers "B.Cu")
 			(roundrect_rratio 0.15)
 			(net "/ch1/OSC_RTN_B")
 			(pinfunction "2_2")
@@ -112697,12 +111410,6 @@
 		(path "/8839fb32-55c9-4c8f-aeb7-879001525133/2f46a983-d66d-49c1-b981-56f8db04c280")
 		(sheetname "/ch4/")
 		(sheetfile "../new_fretboard_rev4/new_fretboard_rev4.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2" "3" "4" "5" "6" "7" "14" "13" "12" "11" "10" "9" "8")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -113177,12 +111884,6 @@
 		(path "/8839fb32-55c9-4c8f-aeb7-879001525133/2243eecb-e1fc-4bee-8d39-03acb308eba2")
 		(sheetname "/ch4/")
 		(sheetfile "../new_fretboard_rev4/new_fretboard_rev4.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "2" "1")
-			)
-		)
 		(solder_mask_margin 0)
 		(solder_paste_margin 0)
 		(solder_paste_margin_ratio -0)
@@ -113216,7 +111917,7 @@
 		(pad "1" smd roundrect
 			(at 0.15 0 180.34)
 			(size 0.25 0.127)
-			(layers "B.Cu" "B.Mask" "B.Paste")
+			(layers "B.Cu")
 			(roundrect_rratio 0.15)
 			(net "/ch4/OSC_CCW_B")
 			(pinfunction "1_1")
@@ -113226,7 +111927,7 @@
 		(pad "2" smd roundrect
 			(at -0.21 0 180.34)
 			(size 0.25 0.127)
-			(layers "B.Cu" "B.Mask" "B.Paste")
+			(layers "B.Cu")
 			(roundrect_rratio 0.15)
 			(net "/ch4/OSC_RTN_B")
 			(pinfunction "2_2")
@@ -113786,12 +112487,6 @@
 		(path "/8839fb32-55c9-4c8f-aeb7-879001525133/caabeec6-8508-4274-8944-56a0851a788b")
 		(sheetname "/ch4/")
 		(sheetfile "../new_fretboard_rev4/new_fretboard_rev4.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -114517,12 +113212,6 @@
 		(path "/d81dbdcc-6717-4204-aeca-4e4d7aa8f7e3/c1ce8da2-64e5-4dce-a786-6de1fe0e34f6")
 		(sheetname "/ch2/")
 		(sheetfile "../new_fretboard_rev4/new_fretboard_rev4.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "2" "1")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -115167,12 +113856,6 @@
 		(path "/5c82e5ae-0637-4409-b9e0-a359e6955a8d/d66e6bab-82c0-42c6-94d4-3e9dbe0757d5")
 		(sheetname "/ch5/")
 		(sheetfile "../new_fretboard_rev4/new_fretboard_rev4.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -115786,12 +114469,6 @@
 		(path "/9f872489-18c0-4951-b181-aa02cd021ee4/0e469857-d39e-4c33-927a-15f1cd508327")
 		(sheetname "/ch3/")
 		(sheetfile "../new_fretboard_rev4/new_fretboard_rev4.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "2" "1")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -116046,12 +114723,6 @@
 		(path "/5c82e5ae-0637-4409-b9e0-a359e6955a8d/ce2f738b-4abb-40b0-9b94-16e3777d95b7")
 		(sheetname "/ch5/")
 		(sheetfile "../new_fretboard_rev4/new_fretboard_rev4.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(solder_mask_margin 0)
 		(solder_paste_margin 0)
 		(solder_paste_margin_ratio -0)
@@ -116060,7 +114731,7 @@
 		(net_tie_pad_groups "1, 2")
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
-			(start -0.210002 0)
+			(start -0.21 0)
 			(end 0.15 0)
 			(stroke
 				(width 0.127)
@@ -116085,7 +114756,7 @@
 		(pad "1" smd roundrect
 			(at 0.15 0 1.01)
 			(size 0.25 0.127)
-			(layers "B.Cu" "B.Mask" "B.Paste")
+			(layers "B.Cu")
 			(roundrect_rratio 0.15)
 			(net "/ch5/COS_B")
 			(pinfunction "1_1")
@@ -116093,9 +114764,9 @@
 			(uuid "22ed10cc-6c96-4b29-8313-939dc681dadc")
 		)
 		(pad "2" smd roundrect
-			(at -0.210002 0 1.01)
+			(at -0.21 0 1.01)
 			(size 0.25 0.127)
-			(layers "B.Cu" "B.Mask" "B.Paste")
+			(layers "B.Cu")
 			(roundrect_rratio 0.15)
 			(net "GND1")
 			(pinfunction "2_2")
@@ -116725,12 +115396,6 @@
 		(path "/d81dbdcc-6717-4204-aeca-4e4d7aa8f7e3/69c6c651-0420-4f64-95b6-68beaf3387ee")
 		(sheetname "/ch2/")
 		(sheetfile "../new_fretboard_rev4/new_fretboard_rev4.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "2" "1")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -117487,12 +116152,6 @@
 		(path "/9f872489-18c0-4951-b181-aa02cd021ee4/b6de68c7-c258-4091-810b-67b4ea242fe3")
 		(sheetname "/ch3/")
 		(sheetfile "../new_fretboard_rev4/new_fretboard_rev4.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "2" "1")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -118218,12 +116877,6 @@
 		(path "/9f872489-18c0-4951-b181-aa02cd021ee4/0def61fd-4980-4c32-a0d3-b617bc4d69df")
 		(sheetname "/ch3/")
 		(sheetfile "../new_fretboard_rev4/new_fretboard_rev4.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "2" "1")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -118826,12 +117479,6 @@
 		(path "/d81dbdcc-6717-4204-aeca-4e4d7aa8f7e3/959d989f-ff30-4930-8666-46106da7b85a")
 		(sheetname "/ch2/")
 		(sheetfile "../new_fretboard_rev4/new_fretboard_rev4.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "2" "1")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -119086,12 +117733,6 @@
 		(path "/8839fb32-55c9-4c8f-aeb7-879001525133/ce2f738b-4abb-40b0-9b94-16e3777d95b7")
 		(sheetname "/ch4/")
 		(sheetfile "../new_fretboard_rev4/new_fretboard_rev4.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(solder_mask_margin 0)
 		(solder_paste_margin 0)
 		(solder_paste_margin_ratio -0)
@@ -119125,7 +117766,7 @@
 		(pad "1" smd roundrect
 			(at 0.15 0 0.68)
 			(size 0.25 0.127)
-			(layers "B.Cu" "B.Mask" "B.Paste")
+			(layers "B.Cu")
 			(roundrect_rratio 0.15)
 			(net "/ch4/COS_B")
 			(pinfunction "1_1")
@@ -119135,7 +117776,7 @@
 		(pad "2" smd roundrect
 			(at -0.21 0 0.68)
 			(size 0.25 0.127)
-			(layers "B.Cu" "B.Mask" "B.Paste")
+			(layers "B.Cu")
 			(roundrect_rratio 0.15)
 			(net "GND1")
 			(pinfunction "2_2")
@@ -119653,12 +118294,6 @@
 		(path "/d81dbdcc-6717-4204-aeca-4e4d7aa8f7e3/0e469857-d39e-4c33-927a-15f1cd508327")
 		(sheetname "/ch2/")
 		(sheetfile "../new_fretboard_rev4/new_fretboard_rev4.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "2" "1")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -120303,12 +118938,6 @@
 		(path "/b216f243-d852-4549-86f1-6812c8642313/d66e6bab-82c0-42c6-94d4-3e9dbe0757d5")
 		(sheetname "/ch1/")
 		(sheetfile "../new_fretboard_rev4/new_fretboard_rev4.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -121076,12 +119705,6 @@
 		(path "/b216f243-d852-4549-86f1-6812c8642313/b6de68c7-c258-4091-810b-67b4ea242fe3")
 		(sheetname "/ch1/")
 		(sheetfile "../new_fretboard_rev4/new_fretboard_rev4.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "2" "1")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -121737,12 +120360,6 @@
 		(path "/d81dbdcc-6717-4204-aeca-4e4d7aa8f7e3/d66e6bab-82c0-42c6-94d4-3e9dbe0757d5")
 		(sheetname "/ch2/")
 		(sheetfile "../new_fretboard_rev4/new_fretboard_rev4.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -122370,12 +120987,6 @@
 		(path "/5c82e5ae-0637-4409-b9e0-a359e6955a8d/05dc8dd5-0f5d-4d8f-aadc-3657f4bbcf7b")
 		(sheetname "/ch5/")
 		(sheetfile "../new_fretboard_rev4/new_fretboard_rev4.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "2" "1")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -123020,12 +121631,6 @@
 		(path "/d81dbdcc-6717-4204-aeca-4e4d7aa8f7e3/caabeec6-8508-4274-8944-56a0851a788b")
 		(sheetname "/ch2/")
 		(sheetfile "../new_fretboard_rev4/new_fretboard_rev4.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -123681,12 +122286,6 @@
 		(path "/b216f243-d852-4549-86f1-6812c8642313/caabeec6-8508-4274-8944-56a0851a788b")
 		(sheetname "/ch1/")
 		(sheetfile "../new_fretboard_rev4/new_fretboard_rev4.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -123952,12 +122551,6 @@
 		(path "/d81dbdcc-6717-4204-aeca-4e4d7aa8f7e3/3adb0e07-ef8b-4f5a-9190-9bcf3ad0b938")
 		(sheetname "/ch2/")
 		(sheetfile "../new_fretboard_rev4/new_fretboard_rev4.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "2" "1")
-			)
-		)
 		(solder_mask_margin 0)
 		(solder_paste_margin 0)
 		(solder_paste_margin_ratio -0)
@@ -123991,7 +122584,7 @@
 		(pad "1" smd roundrect
 			(at 0.15 0)
 			(size 0.25 0.127)
-			(layers "B.Cu" "B.Mask" "B.Paste")
+			(layers "B.Cu")
 			(roundrect_rratio 0.15)
 			(net "/ch2/OSC_CW_B")
 			(pinfunction "1_1")
@@ -124001,7 +122594,7 @@
 		(pad "2" smd roundrect
 			(at -0.21 0)
 			(size 0.25 0.127)
-			(layers "B.Cu" "B.Mask" "B.Paste")
+			(layers "B.Cu")
 			(roundrect_rratio 0.15)
 			(net "/ch2/OSC_RTN_B")
 			(pinfunction "2_2")
@@ -124631,12 +123224,6 @@
 		(path "/b216f243-d852-4549-86f1-6812c8642313/c1ce8da2-64e5-4dce-a786-6de1fe0e34f6")
 		(sheetname "/ch1/")
 		(sheetfile "../new_fretboard_rev4/new_fretboard_rev4.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "2" "1")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -125393,12 +123980,6 @@
 		(path "/d81dbdcc-6717-4204-aeca-4e4d7aa8f7e3/b6de68c7-c258-4091-810b-67b4ea242fe3")
 		(sheetname "/ch2/")
 		(sheetfile "../new_fretboard_rev4/new_fretboard_rev4.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "2" "1")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -125664,12 +124245,6 @@
 		(path "/9f872489-18c0-4951-b181-aa02cd021ee4/877b1b55-58c9-48f4-b280-e5987c4bb95f")
 		(sheetname "/ch3/")
 		(sheetfile "../new_fretboard_rev4/new_fretboard_rev4.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(solder_mask_margin 0)
 		(solder_paste_margin 0)
 		(solder_paste_margin_ratio -0)
@@ -125703,7 +124278,7 @@
 		(pad "1" smd roundrect
 			(at 0.15 0 0.34)
 			(size 0.25 0.127)
-			(layers "B.Cu" "B.Mask" "B.Paste")
+			(layers "B.Cu")
 			(roundrect_rratio 0.15)
 			(net "/ch3/SIN_B")
 			(pinfunction "1_1")
@@ -125713,7 +124288,7 @@
 		(pad "2" smd roundrect
 			(at -0.21 0 0.34)
 			(size 0.25 0.127)
-			(layers "B.Cu" "B.Mask" "B.Paste")
+			(layers "B.Cu")
 			(roundrect_rratio 0.15)
 			(net "GND1")
 			(pinfunction "2_2")
@@ -126287,12 +124862,6 @@
 		(path "/b216f243-d852-4549-86f1-6812c8642313/ccef1b1f-61e9-4110-af12-accc10c6c5eb")
 		(sheetname "/ch1/")
 		(sheetfile "../new_fretboard_rev4/new_fretboard_rev4.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -126906,12 +125475,6 @@
 		(path "/b216f243-d852-4549-86f1-6812c8642313/959d989f-ff30-4930-8666-46106da7b85a")
 		(sheetname "/ch1/")
 		(sheetfile "../new_fretboard_rev4/new_fretboard_rev4.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "2" "1")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -127443,12 +126006,6 @@
 		(path "/b216f243-d852-4549-86f1-6812c8642313/2f46a983-d66d-49c1-b981-56f8db04c280")
 		(sheetname "/ch1/")
 		(sheetfile "../new_fretboard_rev4/new_fretboard_rev4.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2" "3" "4" "5" "6" "7" "14" "13" "12" "11" "10" "9" "8")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -128313,12 +126870,6 @@
 		(path "/8839fb32-55c9-4c8f-aeb7-879001525133/f2c5a003-cf1e-4edc-8d17-bf7decc02ca8")
 		(sheetname "/ch4/")
 		(sheetfile "../new_fretboard_rev4/new_fretboard_rev4.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "2" "1")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -129002,12 +127553,6 @@
 		(path "/d81dbdcc-6717-4204-aeca-4e4d7aa8f7e3/2a77994d-6b89-460d-a1d3-59089f401e0e")
 		(sheetname "/ch2/")
 		(sheetfile "../new_fretboard_rev4/new_fretboard_rev4.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "2" "1")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -129172,12 +127717,6 @@
 		(path "/a0152e75-0148-4804-a584-739184905148")
 		(sheetname "/")
 		(sheetfile "new_fretboard_rev6.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2" "3" "4" "5" "6" "7")
-			)
-		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -129954,12 +128493,6 @@
 		(path "/5c82e5ae-0637-4409-b9e0-a359e6955a8d/f2c5a003-cf1e-4edc-8d17-bf7decc02ca8")
 		(sheetname "/ch5/")
 		(sheetfile "../new_fretboard_rev4/new_fretboard_rev4.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "2" "1")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -130225,17 +128758,11 @@
 		(path "/b216f243-d852-4549-86f1-6812c8642313/3adb0e07-ef8b-4f5a-9190-9bcf3ad0b938")
 		(sheetname "/ch1/")
 		(sheetfile "../new_fretboard_rev4/new_fretboard_rev4.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "2" "1")
-			)
-		)
 		(solder_mask_margin 0)
 		(solder_paste_margin 0)
 		(solder_paste_margin_ratio -0)
 		(clearance 0)
-		(attr smd)
+		(attr smd allow_missing_courtyard)
 		(net_tie_pad_groups "1, 2")
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -130264,7 +128791,7 @@
 		(pad "1" smd roundrect
 			(at 0.15 0 359.33)
 			(size 0.25 0.127)
-			(layers "B.Cu" "B.Mask" "B.Paste")
+			(layers "B.Cu")
 			(roundrect_rratio 0.15)
 			(net "/ch1/OSC_CW_B")
 			(pinfunction "1_1")
@@ -130274,7 +128801,7 @@
 		(pad "2" smd roundrect
 			(at -0.21 0 359.33)
 			(size 0.25 0.127)
-			(layers "B.Cu" "B.Mask" "B.Paste")
+			(layers "B.Cu")
 			(roundrect_rratio 0.15)
 			(net "/ch1/OSC_RTN_B")
 			(pinfunction "2_2")
@@ -130834,12 +129361,6 @@
 		(path "/8839fb32-55c9-4c8f-aeb7-879001525133/d66e6bab-82c0-42c6-94d4-3e9dbe0757d5")
 		(sheetname "/ch4/")
 		(sheetfile "../new_fretboard_rev4/new_fretboard_rev4.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -131495,12 +130016,6 @@
 		(path "/9f872489-18c0-4951-b181-aa02cd021ee4/2331d4bd-138a-4a00-a167-fe124ea8cbc8")
 		(sheetname "/ch3/")
 		(sheetfile "../new_fretboard_rev4/new_fretboard_rev4.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -132128,12 +130643,6 @@
 		(path "/d81dbdcc-6717-4204-aeca-4e4d7aa8f7e3/ab8e17f6-5113-487e-ba33-8e11cc998dbc")
 		(sheetname "/ch2/")
 		(sheetfile "../new_fretboard_rev4/new_fretboard_rev4.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "2" "1")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -132848,12 +131357,6 @@
 		(path "/d81dbdcc-6717-4204-aeca-4e4d7aa8f7e3/e82bf911-585f-433a-aa13-ff2c7a844977")
 		(sheetname "/ch2/")
 		(sheetfile "../new_fretboard_rev4/new_fretboard_rev4.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "2" "1")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -133018,12 +131521,6 @@
 		(path "/1df87b20-9065-4e90-8f6f-82fb0932d13a")
 		(sheetname "/")
 		(sheetfile "new_fretboard_rev6.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1")
-			)
-		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -133767,12 +132264,6 @@
 		(path "/d81dbdcc-6717-4204-aeca-4e4d7aa8f7e3/ccef1b1f-61e9-4110-af12-accc10c6c5eb")
 		(sheetname "/ch2/")
 		(sheetfile "../new_fretboard_rev4/new_fretboard_rev4.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -134498,12 +132989,6 @@
 		(path "/9f872489-18c0-4951-b181-aa02cd021ee4/69c6c651-0420-4f64-95b6-68beaf3387ee")
 		(sheetname "/ch3/")
 		(sheetfile "../new_fretboard_rev4/new_fretboard_rev4.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "2" "1")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -135260,12 +133745,6 @@
 		(path "/5c82e5ae-0637-4409-b9e0-a359e6955a8d/b6de68c7-c258-4091-810b-67b4ea242fe3")
 		(sheetname "/ch5/")
 		(sheetfile "../new_fretboard_rev4/new_fretboard_rev4.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "2" "1")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -135893,12 +134372,6 @@
 		(path "/b216f243-d852-4549-86f1-6812c8642313/ab8e17f6-5113-487e-ba33-8e11cc998dbc")
 		(sheetname "/ch1/")
 		(sheetfile "../new_fretboard_rev4/new_fretboard_rev4.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "2" "1")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -136515,12 +134988,6 @@
 		(path "/8839fb32-55c9-4c8f-aeb7-879001525133/05dc8dd5-0f5d-4d8f-aadc-3657f4bbcf7b")
 		(sheetname "/ch4/")
 		(sheetfile "../new_fretboard_rev4/new_fretboard_rev4.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "2" "1")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -137193,12 +135660,6 @@
 		(path "/5c82e5ae-0637-4409-b9e0-a359e6955a8d/3e641ded-5c67-4196-913a-d86bf0fc540c")
 		(sheetname "/ch5/")
 		(sheetfile "../new_fretboard_rev4/new_fretboard_rev4.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "2" "1")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -137913,12 +136374,6 @@
 		(path "/9f872489-18c0-4951-b181-aa02cd021ee4/c1ce8da2-64e5-4dce-a786-6de1fe0e34f6")
 		(sheetname "/ch3/")
 		(sheetfile "../new_fretboard_rev4/new_fretboard_rev4.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "2" "1")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -138633,12 +137088,6 @@
 		(path "/9f872489-18c0-4951-b181-aa02cd021ee4/e82bf911-585f-433a-aa13-ff2c7a844977")
 		(sheetname "/ch3/")
 		(sheetfile "../new_fretboard_rev4/new_fretboard_rev4.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "2" "1")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -139283,12 +137732,6 @@
 		(path "/9f872489-18c0-4951-b181-aa02cd021ee4/f2c5a003-cf1e-4edc-8d17-bf7decc02ca8")
 		(sheetname "/ch3/")
 		(sheetfile "../new_fretboard_rev4/new_fretboard_rev4.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "2" "1")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -140014,12 +138457,6 @@
 		(path "/8839fb32-55c9-4c8f-aeb7-879001525133/0def61fd-4980-4c32-a0d3-b617bc4d69df")
 		(sheetname "/ch4/")
 		(sheetfile "../new_fretboard_rev4/new_fretboard_rev4.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "2" "1")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -140636,12 +139073,6 @@
 		(path "/5c82e5ae-0637-4409-b9e0-a359e6955a8d/ab8e17f6-5113-487e-ba33-8e11cc998dbc")
 		(sheetname "/ch5/")
 		(sheetfile "../new_fretboard_rev4/new_fretboard_rev4.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "2" "1")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -141314,12 +139745,6 @@
 		(path "/b216f243-d852-4549-86f1-6812c8642313/3e641ded-5c67-4196-913a-d86bf0fc540c")
 		(sheetname "/ch1/")
 		(sheetfile "../new_fretboard_rev4/new_fretboard_rev4.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "2" "1")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -141574,12 +139999,6 @@
 		(path "/5c82e5ae-0637-4409-b9e0-a359e6955a8d/3adb0e07-ef8b-4f5a-9190-9bcf3ad0b938")
 		(sheetname "/ch5/")
 		(sheetfile "../new_fretboard_rev4/new_fretboard_rev4.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "2" "1")
-			)
-		)
 		(solder_mask_margin 0)
 		(solder_paste_margin 0)
 		(solder_paste_margin_ratio -0)
@@ -141613,7 +140032,7 @@
 		(pad "1" smd roundrect
 			(at 0.15 0 0.67)
 			(size 0.25 0.127)
-			(layers "B.Cu" "B.Mask" "B.Paste")
+			(layers "B.Cu")
 			(roundrect_rratio 0.15)
 			(net "/ch5/OSC_CW_B")
 			(pinfunction "1_1")
@@ -141623,7 +140042,7 @@
 		(pad "2" smd roundrect
 			(at -0.21 0 0.67)
 			(size 0.25 0.127)
-			(layers "B.Cu" "B.Mask" "B.Paste")
+			(layers "B.Cu")
 			(roundrect_rratio 0.15)
 			(net "/ch5/OSC_RTN_B")
 			(pinfunction "2_2")
@@ -142253,12 +140672,6 @@
 		(path "/5c82e5ae-0637-4409-b9e0-a359e6955a8d/69c6c651-0420-4f64-95b6-68beaf3387ee")
 		(sheetname "/ch5/")
 		(sheetfile "../new_fretboard_rev4/new_fretboard_rev4.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "2" "1")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -142861,12 +141274,6 @@
 		(path "/9f872489-18c0-4951-b181-aa02cd021ee4/959d989f-ff30-4930-8666-46106da7b85a")
 		(sheetname "/ch3/")
 		(sheetfile "../new_fretboard_rev4/new_fretboard_rev4.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "2" "1")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -143581,12 +141988,6 @@
 		(path "/5c82e5ae-0637-4409-b9e0-a359e6955a8d/c1ce8da2-64e5-4dce-a786-6de1fe0e34f6")
 		(sheetname "/ch5/")
 		(sheetfile "../new_fretboard_rev4/new_fretboard_rev4.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "2" "1")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -143841,12 +142242,6 @@
 		(path "/8839fb32-55c9-4c8f-aeb7-879001525133/3adb0e07-ef8b-4f5a-9190-9bcf3ad0b938")
 		(sheetname "/ch4/")
 		(sheetfile "../new_fretboard_rev4/new_fretboard_rev4.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "2" "1")
-			)
-		)
 		(solder_mask_margin 0)
 		(solder_paste_margin 0)
 		(solder_paste_margin_ratio -0)
@@ -143880,7 +142275,7 @@
 		(pad "1" smd roundrect
 			(at 0.15 0 0.34)
 			(size 0.25 0.127)
-			(layers "B.Cu" "B.Mask" "B.Paste")
+			(layers "B.Cu")
 			(roundrect_rratio 0.15)
 			(net "/ch4/OSC_CW_B")
 			(pinfunction "1_1")
@@ -143890,7 +142285,7 @@
 		(pad "2" smd roundrect
 			(at -0.21 0 0.34)
 			(size 0.25 0.127)
-			(layers "B.Cu" "B.Mask" "B.Paste")
+			(layers "B.Cu")
 			(roundrect_rratio 0.15)
 			(net "/ch4/OSC_RTN_B")
 			(pinfunction "2_2")
@@ -144408,12 +142803,6 @@
 		(path "/5c82e5ae-0637-4409-b9e0-a359e6955a8d/0e469857-d39e-4c33-927a-15f1cd508327")
 		(sheetname "/ch5/")
 		(sheetfile "../new_fretboard_rev4/new_fretboard_rev4.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "2" "1")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
